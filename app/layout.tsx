@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', images: ['/images/compartilhar.webp'] },
   icons: {
     icon: [
-      { url: '/images/icon-v3.png', type: 'image/png', sizes: '500x500' },
-      { url: '/favicon.ico?v=3', sizes: 'any' },
+      { url: '/images/icon-v4.png', type: 'image/png', sizes: '500x500' },
+      { url: '/favicon.ico?v=4', sizes: 'any' },
     ],
     apple: [
       { url: '/images/apple-icon.png', sizes: '180x180' },
