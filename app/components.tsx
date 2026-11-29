@@ -54,6 +54,7 @@ export function Footer() {
     </div>
     <div>
       <h2>Marcas & Categorias</h2>
+      <a href="/produtos/">Catálogo & Preços de Baterias</a>
       <a href="/bateria-moura-salvador/">Bateria Moura Salvador</a>
       <a href="/bateria-heliar-salvador/">Bateria Heliar Salvador</a>
       <a href="/bateria-zetta-salvador/">Bateria Zetta Salvador</a>

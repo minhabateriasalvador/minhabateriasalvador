@@ -1,9 +1,16 @@
 import type { MetadataRoute } from 'next';
 import { indexable, site } from './site';
+import { catalogProducts } from './produtos/catalogo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: '/', priority: 1.0, changeFrequency: 'weekly' as const },
+    { path: '/produtos/', priority: 0.9, changeFrequency: 'weekly' as const },
+    ...catalogProducts.map((product) => ({
+      path: `/produtos/${product.slug}/`,
+      priority: 0.85,
+      changeFrequency: 'weekly' as const,
+    })),
     { path: '/bateria-moura-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/bateria-heliar-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/bateria-zetta-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
