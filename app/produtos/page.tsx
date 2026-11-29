@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { ArrowRight, ShieldCheck, Truck, Zap } from 'lucide-react';
+import { ArrowUpRight, Zap } from 'lucide-react';
 import { Breadcrumbs, ContactButton, NeighborhoodGrid, UrgentCta } from '../components';
 import { site, social } from '../site';
 import { catalogProducts, formatPriceBRL } from './catalogo';
@@ -75,45 +75,43 @@ export default function ProdutosPage() {
             {catalogProducts.map((product) => (
               <article key={product.id} className="catalog-product-card">
                 <div className="catalog-product-top">
-                  <span className="badge-tag">{product.brand}</span>
-                  <span className="badge-ah">{product.amperage}</span>
-                </div>
-
-                <a href={`/produtos/${product.slug}/`} className="catalog-product-media">
-                  <Image
-                    src={product.image}
-                    alt={`${product.title} — Minha Bateria Salvador`}
-                    width={320}
-                    height={320}
-                  />
-                </a>
-
-                <h2 className="catalog-product-title">
-                  <a href={`/produtos/${product.slug}/`}>{product.title}</a>
-                </h2>
-
-                <p className="catalog-product-apps">
-                  <strong>Aplicação:</strong> {product.applicationSummary}
-                </p>
-
-                <div className="catalog-product-meta">
-                  <span>
-                    <ShieldCheck size={15} /> {product.warrantyMonths} meses de garantia
+                  <span className="catalog-product-eyebrow">
+                    {product.brand.toUpperCase()} • {product.amperage}
                   </span>
-                  <span>
-                    <Truck size={15} /> Entrega e instalação grátis
+                  <span className="catalog-product-warranty">
+                    {product.warrantyMonths} meses de garantia
                   </span>
                 </div>
 
-                <div className="catalog-product-price-box">
-                  <strong className="catalog-product-price">{formatPriceBRL(product.price)}</strong>
-                  <small>à base de troca (casco)</small>
-                </div>
-
-                <div className="catalog-product-actions">
-                  <a href={`/produtos/${product.slug}/`} className="catalog-product-detail-link">
-                    Ver detalhes <ArrowRight size={16} />
+                <div className="catalog-product-body">
+                  <a href={`/produtos/${product.slug}/`} className="catalog-product-media">
+                    <Image
+                      src={product.image}
+                      alt={`${product.title} — Minha Bateria Salvador`}
+                      width={260}
+                      height={260}
+                    />
                   </a>
+
+                  <div className="catalog-product-info">
+                    <h2 className="catalog-product-title">
+                      <a href={`/produtos/${product.slug}/`}>{product.title}</a>
+                    </h2>
+
+                    <p className="catalog-product-apps">{product.applicationSummary}</p>
+
+                    <div className="catalog-product-price-box">
+                      <strong className="catalog-product-price">
+                        {formatPriceBRL(product.price)}
+                      </strong>
+                      <small>à base de troca • entrega e instalação grátis</small>
+                    </div>
+
+                    <a href={`/produtos/${product.slug}/`} className="catalog-product-detail-link">
+                      <span>Ver detalhes</span>
+                      <ArrowUpRight size={17} aria-hidden="true" />
+                    </a>
+                  </div>
                 </div>
               </article>
             ))}
