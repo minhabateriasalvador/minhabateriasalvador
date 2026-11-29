@@ -88,7 +88,7 @@ export const catalogProducts: CatalogProduct[] = [
     warrantyMonths: 18,
     applications: ['Gol', 'Onix', 'HB20', 'Palio', 'Fox', 'Voyage', 'Sandero', 'Prisma'],
     applicationSummary: 'Gol, Onix, HB20, Palio, Fox, Voyage, Sandero e Prisma',
-    image: '/images/produtos/zetta-60ah.jpg',
+    image: '/images/produtos/zetta-60ah-v2.jpg',
     brandPageHref: '/bateria-zetta-salvador/',
     brandPageLabel: 'Ver linha completa Zetta',
     description:
@@ -192,7 +192,7 @@ export const catalogProducts: CatalogProduct[] = [
     warrantyMonths: 18,
     applications: ['Celta', 'Corsa', 'Uno', 'Mobi', 'Kwid', 'Palio', 'Classic', 'Ka'],
     applicationSummary: 'Celta, Corsa, Uno, Mobi, Kwid, Palio, Classic e Ka',
-    image: '/images/produtos/zetta-60ah.jpg',
+    image: '/images/produtos/zetta-60ah-v2.jpg',
     brandPageHref: '/bateria-zetta-salvador/',
     brandPageLabel: 'Ver linha completa Zetta',
     description:

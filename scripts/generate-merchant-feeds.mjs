@@ -37,7 +37,7 @@ const products = [
     brand: 'Zetta',
     mpn: 'Z60D',
     price: 409.9,
-    image: '/images/produtos/zetta-60ah.jpg',
+    image: '/images/produtos/zetta-60ah-v2.jpg',
     hasRealPhoto: true,
     description:
       'Bateria Zetta 60Ah (Z60D), 2ª linha produzida pelo Grupo Moura, com 18 meses de garantia e excelente custo-benefício. Entrega rápida e instalação gratuita em Salvador. Valor à base de troca (entrega da bateria usada/casco).',
@@ -85,7 +85,7 @@ const products = [
     brand: 'Zetta',
     mpn: 'Z50D',
     price: 399.9,
-    image: '/images/produtos/zetta-60ah.jpg',
+    image: '/images/produtos/zetta-60ah-v2.jpg',
     hasRealPhoto: true,
     description:
       'Bateria Zetta 50Ah (Z50D), 2ª linha produzida pelo Grupo Moura, com 18 meses de garantia. Ótimo custo-benefício para carros compactos em Salvador, com entrega e instalação gratuitas. Valor à base de troca (casco).',

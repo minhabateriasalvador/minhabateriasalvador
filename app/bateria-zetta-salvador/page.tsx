@@ -95,7 +95,7 @@ export default function ZettaPage() {
           </div>
           <div className="inner-hero-image">
             <Image
-              src="/images/zetta-destaque.webp"
+              src="/images/produtos/zetta-60ah-v2.jpg"
               alt="Bateria Zetta com procedência Grupo Moura em Salvador"
               width={340}
               height={340}
@@ -125,7 +125,7 @@ export default function ZettaPage() {
               <p>Ideal para carros compactos de entrada (Uno, Palio, Ka, Celta, Kwid, Corsa, Gol). Partida rápida e baixo custo.</p>
             </div>
             <div className="visual-card">
-              <Image src="/images/zetta-60ah.webp" alt="Bateria Zetta 60Ah Z60D" width={160} height={160} />
+              <Image src="/images/produtos/zetta-60ah-v2.jpg" alt="Bateria Zetta 60Ah Z60D" width={160} height={160} />
               <h4>Zetta 60Ah (Z60D)</h4>
               <p>A campeã de vendas para hatches e sedans médios (Onix, HB20, Fox, Voyage, Sandero). Escolha preferida de motoristas de app.</p>
             </div>
