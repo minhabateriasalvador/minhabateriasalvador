@@ -166,7 +166,7 @@ export const catalogProducts: CatalogProduct[] = [
     warrantyMonths: 24,
     applications: ['Gol', 'Onix', 'HB20', 'Polo', 'Corolla', 'Civic', 'Argo', 'Sandero'],
     applicationSummary: 'Gol, Onix, HB20, Polo, Corolla, Civic, Argo e Sandero',
-    image: '/images/produtos/heliar-60ah.jpg',
+    image: '/images/produtos/heliar-60ah-v2.jpg',
     brandPageHref: '/bateria-heliar-salvador/',
     brandPageLabel: 'Ver linha completa Heliar',
     description:

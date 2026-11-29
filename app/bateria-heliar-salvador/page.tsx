@@ -96,7 +96,7 @@ export default function HeliarPage() {
           </div>
           <div className="inner-hero-image">
             <Image
-              src="/images/bateria-heliar.webp"
+              src="/images/produtos/heliar-60ah-v2.jpg"
               alt="Bateria Heliar com tecnologia PowerFrame em Salvador"
               width={340}
               height={340}
@@ -121,7 +121,7 @@ export default function HeliarPage() {
 
           <div className="visual-showcase">
             <div className="visual-card">
-              <Image src="/images/bateria-heliar.webp" alt="Bateria Heliar Original PowerFrame" width={160} height={160} />
+              <Image src="/images/produtos/heliar-60ah-v2.jpg" alt="Bateria Heliar Original PowerFrame" width={160} height={160} />
               <h4>Heliar Original PowerFrame</h4>
               <p>A linha mais usada pelas montadoras. Grade estampada com até 66% mais durabilidade e Socorro 24 Horas.</p>
             </div>

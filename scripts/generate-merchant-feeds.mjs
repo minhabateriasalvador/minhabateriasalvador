@@ -73,7 +73,7 @@ const products = [
     brand: 'Heliar',
     mpn: 'HG60HD',
     price: 539.9,
-    image: '/images/produtos/heliar-60ah.jpg',
+    image: '/images/produtos/heliar-60ah-v2.jpg',
     hasRealPhoto: true,
     description:
       'Bateria Heliar 60Ah Free (HG60HD) com tecnologia PowerFrame e 24 meses de garantia oficial de fábrica. Entrega ágil e instalação gratuita em Salvador. Valor à base de troca (entrega da bateria usada/casco).',
