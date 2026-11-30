@@ -17,7 +17,7 @@ export function Header() {
     <header className="header"><div className="container header-inner">
       <a href="/" className="brand" aria-label="Minha Bateria Salvador — início"><Image src="/images/logo.webp" width={541} height={265} alt="Minha Bateria" /><span>SALVADOR</span></a>
       <nav aria-label="Navegação principal" className="desktop-nav">
-        <a href="/#catalogo">Baterias</a>
+        <a href="/produtos/">Baterias</a>
         <a href="/bateria-moura-salvador/">Moura</a>
         <a href="/bateria-heliar-salvador/">Heliar</a>
         <a href="/bateria-zetta-salvador/">Zetta</a>
@@ -29,6 +29,7 @@ export function Header() {
       <ContactButton location="header" className="header-cta">Pedir no WhatsApp</ContactButton>
       <details className="mobile-menu"><summary aria-label="Abrir menu"><Menu aria-hidden="true" /></summary><nav aria-label="Menu móvel">
         <a href="/">Início</a>
+        <a href="/produtos/">Catálogo de Baterias</a>
         <a href="/bateria-moura-salvador/">Bateria Moura</a>
         <a href="/bateria-heliar-salvador/">Bateria Heliar</a>
         <a href="/bateria-zetta-salvador/">Bateria Zetta</a>
