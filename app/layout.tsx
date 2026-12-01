@@ -29,11 +29,11 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', images: ['/images/compartilhar.webp'] },
   icons: {
     icon: [
-      { url: '/images/icon-v5.png', type: 'image/png', sizes: '500x500' },
-      { url: '/favicon.ico?v=5', sizes: 'any' },
+      { url: '/images/icon-v6.png', type: 'image/png', sizes: '500x500' },
+      { url: '/favicon.ico?v=6', sizes: 'any' },
     ],
     apple: [
-      { url: '/images/apple-icon.png?v=5', sizes: '180x180' },
+      { url: '/images/apple-icon.png?v=6', sizes: '180x180' },
     ],
   },
 };
