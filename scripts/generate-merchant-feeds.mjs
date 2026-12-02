@@ -60,7 +60,7 @@ const products = [
     title: 'Bateria Moura 72Ah EFB Start-Stop (MF72LD)',
     brand: 'Moura',
     mpn: 'MF72LD',
-    price: 890.0,
+    price: 939.9,
     image: '/images/produtos/moura-efb.jpg',
     hasRealPhoto: true,
     description:

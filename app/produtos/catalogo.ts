@@ -136,7 +136,7 @@ export const catalogProducts: CatalogProduct[] = [
     modelCode: 'MF72LD',
     amperage: '72Ah',
     technology: 'EFB Start-Stop 12V',
-    price: 890.0,
+    price: 939.9,
     warrantyMonths: 24,
     applications: ['Jeep Compass Diesel/Flex Start-Stop', 'Fiat Toro', 'SUVs médios Start-Stop', 'Picapes com Start-Stop'],
     applicationSummary: 'Jeep Compass Diesel/Flex Start-Stop, Toro, SUVs médios e picapes com Start-Stop',
