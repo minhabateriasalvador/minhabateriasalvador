@@ -70,7 +70,7 @@ export function Footer() {
       <address>{site.address}<br />CEP 41770-095</address>
       <p style={{ marginTop: '12px', fontSize: '0.8rem', color: '#8fa8cb' }}>Atendimento ágil em domicílio nos principais bairros de Salvador — BA.</p>
     </div>
-  </div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Minha Bateria Salvador. Operação local e loja física no STIEP.</span><a href="/politicas-de-privacidade/">Política de privacidade</a></div></footer>;
+  </div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Minha Bateria Salvador • CNPJ 41.271.717/0001-55 • Loja física no STIEP.</span><div style={{ display: 'flex', gap: '18px', flexWrap: 'wrap' }}><a href="/garantia-e-trocas/">Garantia, trocas e devoluções</a><a href="/politicas-de-privacidade/">Política de privacidade</a></div></div></footer>;
 }
 
 export { MobileContact } from './mobile-contact';
