@@ -50,17 +50,20 @@ export default function Contact() {
         <section className="contact-map-section">
           <h2>Como chegar à nossa loja no STIEP</h2>
           <p>Fácil acesso pela Av. Tancredo Neves e Paralela. Traga seu carro para testar alternador e bateria gratuitamente no local.</p>
-          <figure className="article-featured-image" style={{ marginTop: '16px', marginBottom: '24px' }}>
-            <Image
-              src="/images/minha-bateria-loja-salvador.webp"
-              alt="Loja física da Minha Bateria Salvador no STIEP"
-              width={576}
-              height={489}
-              style={{ maxHeight: '440px', width: '100%', objectFit: 'cover', objectPosition: 'center 12%' }}
-            />
-            <figcaption>Nossa loja física na Rua Arthur Fraga, 218 — STIEP, Salvador — BA.</figcaption>
-          </figure>
-          <GoogleMapLazy height={400} theme="light" />
+          <div className="contact-location-grid">
+            <figure className="contact-store-photo">
+              <Image
+                src="/images/minha-bateria-loja-salvador.webp"
+                alt="Loja física da Minha Bateria Salvador no STIEP"
+                width={576}
+                height={489}
+              />
+              <figcaption>Nossa loja física na Rua Arthur Fraga, 218 — STIEP, Salvador — BA.</figcaption>
+            </figure>
+            <div className="contact-map-box">
+              <GoogleMapLazy height={420} theme="light" />
+            </div>
+          </div>
         </section>
 
         <section>
