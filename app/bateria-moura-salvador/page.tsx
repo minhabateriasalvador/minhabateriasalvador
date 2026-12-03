@@ -16,7 +16,9 @@ export const metadata: Metadata = {
     title: pageData.title,
     description: pageData.description,
     url: `/${pageData.slug}/`,
+    images: [{ url: '/images/moura-transparent.webp', width: 720, height: 720, alt: 'Bateria Moura Automotiva em Salvador' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/moura-transparent.webp'] },
 };
 
 export default function MouraPage() {
@@ -43,7 +45,7 @@ export default function MouraPage() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Bateria Moura Automotiva em Salvador',
-    image: `${site.url}/images/moura-convencional.webp`,
+    image: `${site.url}/images/moura-transparent.webp`,
     description: pageData.description,
     brand: {
       '@type': 'Brand',
@@ -96,7 +98,7 @@ export default function MouraPage() {
           </div>
           <div className="inner-hero-image">
             <Image
-              src="/images/moura-convencional.webp"
+              src="/images/moura-transparent.webp"
               alt="Bateria Moura Automotiva com entrega e instalação em Salvador"
               width={340}
               height={340}

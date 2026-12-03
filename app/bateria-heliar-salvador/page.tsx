@@ -16,7 +16,9 @@ export const metadata: Metadata = {
     title: pageData.title,
     description: pageData.description,
     url: `/${pageData.slug}/`,
+    images: [{ url: '/images/heliar-transparent.webp', width: 720, height: 720, alt: 'Bateria Heliar em Salvador' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/heliar-transparent.webp'] },
 };
 
 export default function HeliarPage() {
@@ -96,7 +98,7 @@ export default function HeliarPage() {
           </div>
           <div className="inner-hero-image">
             <Image
-              src="/images/produtos/heliar-60ah-v2.jpg"
+              src="/images/heliar-transparent.webp"
               alt="Bateria Heliar com tecnologia PowerFrame em Salvador"
               width={340}
               height={340}

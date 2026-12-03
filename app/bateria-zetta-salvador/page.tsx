@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     title: pageData.title,
     description: pageData.description,
     url: `/${pageData.slug}/`,
+    images: [{ url: '/images/zetta-transparent.webp', width: 720, height: 720, alt: 'Bateria Zetta 60Ah em Salvador' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/zetta-transparent.webp'] },
 };
 
 export default function ZettaPage() {
@@ -42,7 +44,7 @@ export default function ZettaPage() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Bateria Zetta Fabricada pela Moura em Salvador',
-    image: `${site.url}/images/bateria-carro.webp`,
+    image: `${site.url}/images/zetta-transparent.webp`,
     description: pageData.description,
     brand: {
       '@type': 'Brand',
@@ -95,7 +97,7 @@ export default function ZettaPage() {
           </div>
           <div className="inner-hero-image">
             <Image
-              src="/images/produtos/zetta-60ah-v2.jpg"
+              src="/images/zetta-transparent.webp"
               alt="Bateria Zetta com procedência Grupo Moura em Salvador"
               width={340}
               height={340}

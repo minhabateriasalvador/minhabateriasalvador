@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     title: 'Posso Colocar Bateria Comum em Carro com Sistema Start-Stop?',
     description: 'Alerta técnico: colocar bateria convencional em carro Start-Stop reduz a vida útil para menos de 6 meses e pode queimar componentes.',
     url: '/duvidas/bateria-comum-em-carro-start-stop/',
+    images: [{ url: '/images/artigo-start-stop.webp', width: 1200, height: 675, alt: 'Técnico testando bateria Start-Stop EFB/AGM em veículo moderno' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/artigo-start-stop.webp'] },
 };
 
 export default function StartStopDuvidaPage() {
@@ -35,6 +37,7 @@ export default function StartStopDuvidaPage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Posso Colocar Bateria Comum em Carro com Sistema Start-Stop?',
+    image: `${site.url}/images/artigo-start-stop.webp`,
     description: 'Análise detalhada sobre a incompatibilidade de baterias convencionais com sistemas automotivos Start-Stop modernos.',
     author: {
       '@type': 'Organization',
@@ -90,10 +93,10 @@ export default function StartStopDuvidaPage() {
 
         <figure className="article-featured-image">
           <Image
-            src="/images/bateria-start-stop.webp"
-            alt="Bateria Start-Stop EFB e AGM instalada em veículo moderno em Salvador"
-            width={860}
-            height={460}
+            src="/images/artigo-start-stop.webp"
+            alt="Técnico realizando diagnóstico elétrico em bateria automotiva Start-Stop em Salvador"
+            width={1200}
+            height={675}
             priority
           />
           <figcaption>
