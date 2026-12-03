@@ -56,7 +56,7 @@ export default function Contact() {
               alt="Loja física da Minha Bateria Salvador no STIEP"
               width={576}
               height={489}
-              style={{ maxHeight: '340px', objectFit: 'cover' }}
+              style={{ maxHeight: '440px', width: '100%', objectFit: 'cover', objectPosition: 'center 12%' }}
             />
             <figcaption>Nossa loja física na Rua Arthur Fraga, 218 — STIEP, Salvador — BA.</figcaption>
           </figure>
