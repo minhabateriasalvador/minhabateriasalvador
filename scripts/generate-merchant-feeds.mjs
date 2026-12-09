@@ -136,6 +136,11 @@ fs.mkdirSync(outDir, { recursive: true });
 
 const readyProducts = products.filter((p) => p.hasRealPhoto);
 
+const EXTRA_IMAGES = [
+  `${SITE_URL}/images/produtos/extra-entrega-instalacao.jpg`,
+  `${SITE_URL}/images/produtos/extra-teste-eletrico.jpg`,
+].join(',');
+
 // 1. Feed Principal de Produtos (TSV - compatível com Google Sheets e upload direto no Merchant Center)
 const productHeaders = [
   'id',
@@ -143,6 +148,7 @@ const productHeaders = [
   'description',
   'link',
   'image_link',
+  'additional_image_link',
   'availability',
   'price',
   'condition',
@@ -159,6 +165,7 @@ const productRows = readyProducts.map((p) =>
     p.description,
     `${SITE_URL}/produtos/${p.slug}/`,
     `${SITE_URL}${p.image}`,
+    EXTRA_IMAGES,
     'in_stock',
     `${p.price.toFixed(2)} BRL`,
     'new',

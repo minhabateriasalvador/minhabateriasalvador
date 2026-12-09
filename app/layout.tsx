@@ -24,7 +24,17 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: 'Bateria Salvador | Disk Bateria Moura, Heliar e Zetta', template: '%s' },
   description: 'Disk Bateria Salvador com entrega rápida e instalação grátis. Bateria Moura, Heliar e Zetta com teste elétrico no local. Peça seu orçamento pelo WhatsApp!',
-  robots: { index: indexable, follow: true },
+  robots: {
+    index: indexable,
+    follow: true,
+    googleBot: {
+      index: indexable,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: social,
   twitter: { card: 'summary_large_image', images: ['/images/compartilhar.webp'] },
   icons: {

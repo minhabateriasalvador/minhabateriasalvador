@@ -34,8 +34,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       images: [
         {
           url: product.image,
-          width: 800,
-          height: 800,
+          width: 1200,
+          height: 1200,
           alt: product.title,
         },
       ],
@@ -67,7 +67,11 @@ export default async function ProdutoDetailPage({ params }: PageProps) {
     name: product.title,
     sku: product.id,
     mpn: product.modelCode,
-    image: [`${site.url}${product.image}`],
+    image: [
+      `${site.url}${product.image}`,
+      `${site.url}/images/produtos/extra-entrega-instalacao.jpg`,
+      `${site.url}/images/produtos/extra-teste-eletrico.jpg`,
+    ],
     description: product.description,
     brand: {
       '@type': 'Brand',
