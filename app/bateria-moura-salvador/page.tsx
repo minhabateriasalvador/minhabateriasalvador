@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: pageData.title,
     description: pageData.description,
     url: `/${pageData.slug}/`,
-    images: [{ url: '/images/moura-transparent.webp', width: 720, height: 720, alt: 'Bateria Moura Automotiva em Salvador' }],
+    images: [{ url: '/images/moura-transparent.webp', width: 1024, height: 1024, alt: 'Bateria Moura Automotiva em Salvador' }],
   },
   twitter: { card: 'summary_large_image', images: ['/images/moura-transparent.webp'] },
 };
