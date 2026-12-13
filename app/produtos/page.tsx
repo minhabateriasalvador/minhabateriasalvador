@@ -16,7 +16,9 @@ export const metadata: Metadata = {
     description:
       'Preços à base de troca para baterias Moura, Heliar, Zetta, Onbat e Kondor com entrega e instalação grátis em Salvador.',
     url: '/produtos/',
+    images: [{ url: '/images/vitrine-produtos.webp', width: 1200, height: 675, alt: 'Catálogo de Baterias Moura, Heliar e Zetta em Salvador' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/vitrine-produtos.webp'] },
 };
 
 export default function ProdutosPage() {

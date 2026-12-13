@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: pageData.title,
     description: pageData.description,
     url: `/${pageData.slug}/`,
-    images: [{ url: '/images/zetta-transparent.webp', width: 720, height: 720, alt: 'Bateria Zetta 60Ah em Salvador' }],
+    images: [{ url: '/images/zetta-transparent.webp', width: 1024, height: 1024, alt: 'Bateria Zetta 60Ah em Salvador' }],
   },
   twitter: { card: 'summary_large_image', images: ['/images/zetta-transparent.webp'] },
 };

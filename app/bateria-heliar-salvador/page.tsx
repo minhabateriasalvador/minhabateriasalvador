@@ -45,7 +45,7 @@ export default function HeliarPage() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Bateria Heliar com Tecnologia PowerFrame em Salvador',
-    image: `${site.url}/images/bateria-carro.webp`,
+    image: `${site.url}/images/heliar-transparent.webp`,
     description: pageData.description,
     brand: {
       '@type': 'Brand',

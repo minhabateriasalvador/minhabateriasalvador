@@ -20,7 +20,7 @@ export const social = {
   locale: 'pt_BR',
   type: 'website' as const,
   siteName: site.name,
-  images: [{ url: '/images/compartilhar.webp', width: 1200, height: 630, alt: 'Minha Bateria Salvador' }],
+  images: [{ url: '/images/compartilhar.webp', width: 1200, height: 675, alt: 'Minha Bateria Salvador — Baterias Moura, Heliar e Zetta com entrega e instalação grátis' }],
 };
 
 export const whatsapp = (subject = 'uma bateria') =>

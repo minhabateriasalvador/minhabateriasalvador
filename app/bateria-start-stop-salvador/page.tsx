@@ -16,7 +16,9 @@ export const metadata: Metadata = {
     title: pageData.title,
     description: pageData.description,
     url: `/${pageData.slug}/`,
+    images: [{ url: '/images/start-stop-transparent.webp', width: 1024, height: 1024, alt: 'Bateria Moura EFB Start-Stop em Salvador' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/start-stop-transparent.webp'] },
 };
 
 export default function StartStopPage() {
@@ -43,7 +45,7 @@ export default function StartStopPage() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Bateria Start-Stop EFB e AGM em Salvador',
-    image: `${site.url}/images/bateria-start-stop.webp`,
+    image: `${site.url}/images/start-stop-transparent.webp`,
     description: pageData.description,
     brand: {
       '@type': 'Brand',
@@ -96,10 +98,10 @@ export default function StartStopPage() {
           </div>
           <div className="inner-hero-image">
             <Image
-              src="/images/bateria-start-stop.webp"
-              alt="Baterias Start-Stop EFB e AGM em Salvador"
-              width={320}
-              height={320}
+              src="/images/start-stop-transparent.webp"
+              alt="Bateria Moura EFB Start-Stop com entrega e instalação em Salvador"
+              width={340}
+              height={340}
               priority
             />
           </div>
