@@ -9,8 +9,8 @@ export const site = {
   reviews: 'https://g.page/r/CYW5cmQjz2TREBM/review',
   googleSearch: 'https://www.google.com/search?q=Minha+Bateria+Salvador',
   googleReviewsPopup: 'https://www.google.com/search?q=Minha+Bateria+Salvador#lrd=0x7161b1f6bcbae1d:0xd164cf236472b985,1,,,,',
-  reviewsCount: 275,
-  ratingValue: '4.9',
+  reviewsCount: 311,
+  ratingValue: '5.0',
 };
 
 // Site liberado e indexavel oficialmente para producao e Google Search Console
