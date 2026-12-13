@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     title: 'Carro Não Pega e Faz Barulho de Estalo: É Bateria ou Motor de Arranque?',
     description: 'Diagnóstico rápido para motoristas: estalos rápidos na partida costumam indicar bateria arriada. Veja o que fazer em Salvador.',
     url: '/duvidas/carro-nao-pega-estalos-bateria-ou-arranque/',
+    images: [{ url: '/images/artigo-estalos-partida.webp', width: 1200, height: 675, alt: 'Motorista girando a chave na ignição com luz de alerta da bateria acesa no painel' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/images/artigo-estalos-partida.webp'] },
 };
 
 export default function EstaloPartidaPage() {
@@ -35,6 +37,7 @@ export default function EstaloPartidaPage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Carro Não Pega e Faz Barulho de Estalo: É Bateria ou Motor de Arranque?',
+    image: `${site.url}/images/artigo-estalos-partida.webp`,
     description: 'Guia de diagnóstico veicular para identificar falhas na partida: bateria fraca vs motor de arranque.',
     author: {
       '@type': 'Organization',
@@ -50,7 +53,7 @@ export default function EstaloPartidaPage() {
       },
     },
     datePublished: '2026-03-08',
-    dateModified: '2026-03-08',
+    dateModified: '2026-12-13',
     mainEntityOfPage: `${site.url}/duvidas/carro-nao-pega-estalos-bateria-ou-arranque/`,
   };
 
@@ -90,10 +93,10 @@ export default function EstaloPartidaPage() {
 
         <figure className="article-featured-image">
           <Image
-            src="/images/bateria-moura-salvador-herov2.webp"
-            alt="Teste de bateria e sistema elétrico veicular em Salvador"
-            width={860}
-            height={460}
+            src="/images/artigo-estalos-partida.webp"
+            alt="Motorista girando a chave na ignição com luz de alerta da bateria acesa no painel"
+            width={1200}
+            height={675}
             priority
           />
           <figcaption>
