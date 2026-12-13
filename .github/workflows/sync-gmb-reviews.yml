@@ -1,0 +1,43 @@
+name: Sincronizar Avaliações do Google Meu Negócio
+
+on:
+  schedule:
+    # Roda todos os dias às 06:00 (horário de Salvador / UTC-3)
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-reviews:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Consultar Google Business Profile API e atualizar app/site.ts
+        env:
+          GMB_CLIENT_ID: ${{ secrets.GMB_CLIENT_ID }}
+          GMB_CLIENT_SECRET: ${{ secrets.GMB_CLIENT_SECRET }}
+          GMB_REFRESH_TOKEN: ${{ secrets.GMB_REFRESH_TOKEN }}
+          GMB_ACCOUNT_ID: ${{ secrets.GMB_ACCOUNT_ID }}
+          GMB_LOCATION_ID: ${{ secrets.GMB_LOCATION_ID }}
+        run: node scripts/sync-gmb-reviews.mjs
+
+      - name: Commit e push se houver atualização
+        run: |
+          if git diff --quiet app/site.ts; then
+            echo "Sem alterações nas avaliações."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/site.ts
+          git commit -m "chore(seo): atualiza avaliacoes do Google Meu Negocio automaticamente"
+          git push origin HEAD:main
