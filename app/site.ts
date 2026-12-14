@@ -3,7 +3,7 @@ export const site = {
   url: 'https://www.minhabateriasalvador.com.br',
   phone: '5571993151471',
   phoneDisplay: '(71) 99315-1471',
-  email: 'contato@minhabateria.com.br',
+  email: 'contato@minhabateriasalvador.com.br',
   address: 'Rua Arthur Fraga, 218, Loja 01 — STIEP, Salvador — BA',
   maps: 'https://maps.google.com/maps?cid=15088412402514049413',
   reviews: 'https://g.page/r/CYW5cmQjz2TREBM/review',
