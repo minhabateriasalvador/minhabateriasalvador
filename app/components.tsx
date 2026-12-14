@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { ArrowUpRight, Menu, Phone, MapPin, ChevronDown, ShieldCheck, Truck, Zap, Clock3, Wrench, Star } from 'lucide-react';
 import { site, whatsapp, neighborhoods, testimonials } from './site';
+import { bairroSlugByName } from './bairros/bairros-data';
 
 export function WhatsAppIcon({ size = 20 }: { size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.14 19.7L3 29l6.47-1.78A13 13 0 1 0 16 3Zm0 23.7c-2.08 0-4.12-.56-5.9-1.62l-.42-.25-3.84 1.06 1.03-3.74-.28-.43A10.7 10.7 0 1 1 16 26.7Zm5.87-8.03c-.32-.16-1.9-.94-2.2-1.05-.29-.1-.5-.16-.71.16-.21.32-.81 1.05-.99 1.26-.18.21-.36.24-.68.08-1.87-.94-3.1-1.68-4.33-3.8-.33-.57.33-.53.94-1.77.11-.21.05-.4-.03-.56-.08-.16-.71-1.7-.97-2.33-.26-.62-.53-.54-.71-.55h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.37 4.76.75.32 1.34.51 1.8.65.76.24 1.45.21 2 .13.61-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37Z" /></svg>;
@@ -186,11 +187,18 @@ export function NeighborhoodGrid() {
       <h3>Atendimento e Entrega Rápida nos Bairros de Salvador:</h3>
       <p>Cobrimos as principais regiões com instalação no seu domicílio, condomínio, trabalho ou na rua:</p>
       <div className="neighborhood-chips">
-        {neighborhoods.map((n) => (
-          <span key={n} className="neighborhood-chip">
-            <MapPin size={13} /> {n}
-          </span>
-        ))}
+        {neighborhoods.map((n) => {
+          const slug = bairroSlugByName[n];
+          return slug ? (
+            <a key={n} href={`/bairros/${slug}/`} className="neighborhood-chip">
+              <MapPin size={13} /> {n}
+            </a>
+          ) : (
+            <span key={n} className="neighborhood-chip">
+              <MapPin size={13} /> {n}
+            </span>
+          );
+        })}
       </div>
     </div>
   );

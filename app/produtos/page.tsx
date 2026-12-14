@@ -6,7 +6,7 @@ import { site, social } from '../site';
 import { catalogProducts, formatPriceBRL } from './catalogo';
 
 export const metadata: Metadata = {
-  title: 'Baterias Automotivas em Salvador com Preço à Base de Troca | Minha Bateria Salvador',
+  title: 'Catálogo e Preços de Baterias em Salvador | Base de Troca',
   description:
     'Confira os preços das baterias mais vendidas em Salvador: Moura, Heliar, Zetta, Onbat e Kondor (50Ah, 60Ah, 72Ah EFB Start-Stop e 75Ah). Entrega e instalação grátis.',
   alternates: { canonical: '/produtos/' },

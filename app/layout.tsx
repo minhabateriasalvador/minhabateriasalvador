@@ -22,8 +22,8 @@ const metropolis = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: 'Bateria Salvador | Disk Bateria Moura, Heliar e Zetta', template: '%s' },
-  description: 'Disk Bateria Salvador com entrega rápida e instalação grátis. Bateria Moura, Heliar e Zetta com teste elétrico no local. Peça seu orçamento pelo WhatsApp!',
+  title: { default: 'Bateria Salvador | Disk Bateria com Entrega Grátis', template: '%s' },
+  description: 'Disk Bateria Salvador com entrega rápida, instalação grátis e teste elétrico no local. Moura, Heliar e Zetta com nota 5.0 no Google. Peça no WhatsApp!',
   robots: {
     index: indexable,
     follow: true,

@@ -19,13 +19,13 @@ import { Breadcrumbs, ContactButton, FAQ, NeighborhoodGrid, ReviewsSection, Urge
 import { site, social, whatsapp } from '../site';
 
 export const metadata: Metadata = {
-  title: 'Disk Bateria Salvador | Troca no Local, Entrega Rápida e Instalação Grátis',
-  description: 'Disk Bateria Salvador com entrega rápida em até 50 min e instalação grátis. Teste eletrônico do alternador e bateria no local. Moura, Heliar e Zetta com nota 4.9 no Google!',
+  title: 'Troca de Bateria a Domicílio e Teste Elétrico | Salvador',
+  description: 'Troca de bateria a domicílio em Salvador com entrega rápida, instalação grátis e teste eletrônico do alternador no local. Nota 5.0 no Google. Peça no WhatsApp!',
   alternates: { canonical: '/servicos/' },
   openGraph: {
     ...social,
-    title: 'Disk Bateria Salvador | Troca no Local, Entrega Rápida e Instalação Grátis',
-    description: 'Bateria arriou em Salvador? Entrega rápida e instalação grátis em domicílio. Teste elétrico computadorizado no local.',
+    title: 'Troca de Bateria a Domicílio e Teste Elétrico em Salvador',
+    description: 'Bateria arriou em Salvador? Entrega rápida e instalação grátis em domicílio com teste elétrico computadorizado no local.',
     url: '/servicos/',
   },
 };

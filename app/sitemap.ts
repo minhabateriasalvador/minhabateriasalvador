@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { indexable, site } from './site';
 import { catalogProducts } from './produtos/catalogo';
+import { bairrosPages } from './bairros/bairros-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
@@ -15,6 +16,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/bateria-heliar-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/bateria-zetta-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/bateria-start-stop-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
+    ...bairrosPages.map((b) => ({
+      path: `/bairros/${b.slug}/`,
+      priority: 0.85,
+      changeFrequency: 'monthly' as const,
+    })),
     { path: '/servicos/', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/duvidas/', priority: 0.8, changeFrequency: 'weekly' as const },
     { path: '/duvidas/carro-nao-pega-estalos-bateria-ou-arranque/', priority: 0.8, changeFrequency: 'monthly' as const },

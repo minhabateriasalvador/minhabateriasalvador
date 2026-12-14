@@ -53,6 +53,8 @@
 .neighborhood-section p{font-size:.9rem;color:var(--muted);margin-bottom:18px}
 .neighborhood-chips{display:flex;flex-wrap:wrap;gap:9px}
 .neighborhood-chip{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid #d4e0ee;border-radius:20px;padding:6px 14px;font-size:.82rem;font-weight:600;color:var(--ink)}
+a.neighborhood-chip{text-decoration:none;transition:border-color .15s,background .15s}
+a.neighborhood-chip:hover{border-color:var(--blue);background:#edf4fc}
 .neighborhood-chip svg{color:var(--blue)}
 
 /* Hub de Artigos & Central de Dúvidas */

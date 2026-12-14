@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const product = getProductBySlug(slug);
   if (!product) return {};
 
-  const title = `${product.title} em Salvador | ${formatPriceBRL(product.price)}`;
+  const title = `${product.shortTitle} em Salvador | ${formatPriceBRL(product.price)}`;
   const description = `${product.title} por ${formatPriceBRL(product.price)} à base de troca em Salvador. ${product.warrantyMonths} meses de garantia, entrega rápida e instalação grátis. Peça no WhatsApp!`;
 
   return {

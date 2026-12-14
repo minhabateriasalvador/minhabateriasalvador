@@ -171,10 +171,13 @@ export default function MouraVsHeliarPage() {
 
           <h2>3. Onde Comprar Moura e Heliar com o Melhor Preço em Salvador?</h2>
           <p>
-            Na <strong>Minha Bateria Salvador</strong>, mantemos estoque rotativo e sempre novo tanto da Moura quanto da Heliar. Você não corre o risco de comprar uma bateria que ficou parada meses em prateleiras perdendo a vida útil.
+            Na <strong>Minha Bateria Salvador</strong>, mantemos estoque rotativo e sempre novo tanto de{' '}
+            <a href="/bateria-moura-salvador/" className="text-link">Bateria Moura em Salvador</a> quanto de{' '}
+            <a href="/bateria-heliar-salvador/" className="text-link">Bateria Heliar em Salvador</a>. Você não corre o risco de comprar uma bateria que ficou parada meses em prateleiras perdendo a vida útil.
           </p>
           <p>
-            Levamos ambas as opções até você, com entrega e instalação gratuita em Salvador e pagamento facilitado no cartão ou Pix à base de troca.
+            Levamos ambas as opções até você, com entrega e instalação gratuita em Salvador e pagamento facilitado no cartão ou Pix à base de troca. Confira também nossa linha completa no{' '}
+            <a href="/produtos/" className="text-link">catálogo de baterias com preço à base de troca</a>.
           </p>
         </div>
 
