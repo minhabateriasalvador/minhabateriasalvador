@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import {
   ArrowUpRight,
@@ -37,6 +38,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: bairro.title,
       description: bairro.description,
       url: `/bairros/${bairro.slug}/`,
+      images: [
+        {
+          url: bairro.image,
+          width: 1200,
+          height: 675,
+          alt: bairro.imageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      images: [bairro.image],
     },
   };
 }
@@ -58,6 +71,7 @@ export default async function BairroPage({ params }: PageProps) {
     name: `Entrega e Instalação de Bateria Automotiva em ${bairro.name}, Salvador`,
     serviceType: 'Disk Bateria e Troca de Bateria Automotiva a Domicílio',
     description: bairro.description,
+    image: `${site.url}${bairro.image}`,
     areaServed: [
       { '@type': 'AdministrativeArea', name: `${bairro.name}, Salvador - BA` },
       ...bairro.nearbyAreas.map((area) => ({
@@ -100,32 +114,45 @@ export default async function BairroPage({ params }: PageProps) {
       <Breadcrumbs items={breadcrumbItems} />
 
       <section className="inner-hero">
-        <div className="container">
-          <p className="eyebrow">
-            <MapPin size={14} /> DISK BATERIA EM {bairro.name.toUpperCase()} • SALVADOR
-          </p>
-          <h1>Bateria Automotiva em {bairro.name}: entrega rápida e instalação grátis.</h1>
-          <p>
-            Precisa trocar a bateria do carro em <strong>{bairro.name}</strong>? A{' '}
-            <strong>Minha Bateria Salvador</strong> sai da nossa loja no STIEP ({bairro.distanceFromStiep}) com previsão média de{' '}
-            <strong>{bairro.eta}</strong>, teste elétrico gratuito e baterias Moura, Heliar e Zetta com garantia oficial.
-          </p>
-          <div className="hero-actions" style={{ marginTop: '28px' }}>
-            <ContactButton location={`bairro-${bairro.slug}-hero`} subject={`bateria em ${bairro.name}`}>
-              Pedir bateria em {bairro.name}
-            </ContactButton>
-            <a
-              className="phone-link"
-              href={`tel:+${site.phone}`}
-              data-contact="phone"
-              data-location={`bairro-${bairro.slug}-hero`}
-            >
-              <Phone size={20} />
-              <span>
-                <small>Atendimento direto</small>
-                {site.phoneDisplay}
-              </span>
-            </a>
+        <div className="container inner-hero-split">
+          <div>
+            <p className="eyebrow">
+              <MapPin size={14} /> DISK BATERIA EM {bairro.name.toUpperCase()} • SALVADOR
+            </p>
+            <h1>Bateria Automotiva em {bairro.name}: entrega rápida e instalação grátis.</h1>
+            <p>
+              Precisa trocar a bateria do carro em <strong>{bairro.name}</strong>? A{' '}
+              <strong>Minha Bateria Salvador</strong> sai da nossa loja no STIEP ({bairro.distanceFromStiep}) com previsão média de{' '}
+              <strong>{bairro.eta}</strong>, teste elétrico gratuito e baterias Moura, Heliar e Zetta com garantia oficial.
+            </p>
+            <div className="hero-actions" style={{ marginTop: '28px' }}>
+              <ContactButton location={`bairro-${bairro.slug}-hero`} subject={`bateria em ${bairro.name}`}>
+                Pedir bateria em {bairro.name}
+              </ContactButton>
+              <a
+                className="phone-link"
+                href={`tel:+${site.phone}`}
+                data-contact="phone"
+                data-location={`bairro-${bairro.slug}-hero`}
+              >
+                <Phone size={20} />
+                <span>
+                  <small>Atendimento direto</small>
+                  {site.phoneDisplay}
+                </span>
+              </a>
+            </div>
+          </div>
+          <div className="inner-hero-image">
+            <Image
+              src={bairro.image}
+              alt={bairro.imageAlt}
+              width={1200}
+              height={675}
+              sizes="(max-width: 860px) 95vw, 44vw"
+              priority
+              style={{ width: '100%', height: 'auto', maxHeight: '320px', objectFit: 'cover', padding: 0 }}
+            />
           </div>
         </div>
       </section>

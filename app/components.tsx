@@ -191,7 +191,7 @@ export function NeighborhoodGrid() {
           const slug = bairroSlugByName[n];
           return slug ? (
             <a key={n} href={`/bairros/${slug}/`} className="neighborhood-chip">
-              <MapPin size={13} /> {n}
+              <MapPin size={13} /> {n} <ArrowUpRight size={13} aria-hidden="true" />
             </a>
           ) : (
             <span key={n} className="neighborhood-chip">
