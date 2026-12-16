@@ -21,6 +21,13 @@ const nextConfig: NextConfig = {
           { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' },
         ],
       },
+      {
+        source: '/feeds/:path*',
+        headers: [
+          { key: 'Content-Type', value: 'text/tab-separated-values; charset=utf-8' },
+          { key: 'Cache-Control', value: 'public, max-age=300' },
+        ],
+      },
     ];
   },
   async rewrites() {

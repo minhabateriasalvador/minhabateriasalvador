@@ -132,7 +132,9 @@ const GOOGLE_CATEGORY =
   'Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Electrical > Motor Vehicle Batteries';
 
 const outDir = path.resolve(process.cwd(), 'merchant-center');
+const publicFeedsDir = path.resolve(process.cwd(), 'public', 'feeds');
 fs.mkdirSync(outDir, { recursive: true });
+fs.mkdirSync(publicFeedsDir, { recursive: true });
 
 const readyProducts = products.filter((p) => p.hasRealPhoto);
 
@@ -176,11 +178,9 @@ const productRows = readyProducts.map((p) =>
   ].join('\t')
 );
 
-fs.writeFileSync(
-  path.join(outDir, '1-feed-produtos-merchant-center.tsv'),
-  [productHeaders.join('\t'), ...productRows].join('\n'),
-  'utf8'
-);
+const productsContent = [productHeaders.join('\t'), ...productRows].join('\n');
+fs.writeFileSync(path.join(outDir, '1-feed-produtos-merchant-center.tsv'), productsContent, 'utf8');
+fs.writeFileSync(path.join(publicFeedsDir, 'produtos.tsv'), productsContent, 'utf8');
 
 // 2. Feed de Inventário Local (TSV - vincula cada produto ao store_code da loja no STIEP)
 const inventoryHeaders = ['store_code', 'id', 'availability', 'price'];
@@ -188,10 +188,8 @@ const inventoryRows = readyProducts.map((p) =>
   [STORE_CODE, p.id, 'in_stock', `${p.price.toFixed(2)} BRL`].join('\t')
 );
 
-fs.writeFileSync(
-  path.join(outDir, '2-feed-inventario-local-merchant-center.tsv'),
-  [inventoryHeaders.join('\t'), ...inventoryRows].join('\n'),
-  'utf8'
-);
+const inventoryContent = [inventoryHeaders.join('\t'), ...inventoryRows].join('\n');
+fs.writeFileSync(path.join(outDir, '2-feed-inventario-local-merchant-center.tsv'), inventoryContent, 'utf8');
+fs.writeFileSync(path.join(publicFeedsDir, 'inventario-local.tsv'), inventoryContent, 'utf8');
 
-console.log(`Feeds gerados em ${outDir} com ${readyProducts.length} produtos (fotos reais).`);
+console.log(`Feeds gerados em ${outDir} e ${publicFeedsDir} com ${readyProducts.length} produtos (fotos reais).`);
