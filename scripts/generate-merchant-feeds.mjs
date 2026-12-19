@@ -126,6 +126,45 @@ const products = [
     description:
       'Bateria Kondor 60Ah Automotiva com 12 meses de garantia — opção econômica com entrega rápida e instalação gratuita em Salvador. Valor à base de troca (casco).',
   },
+  {
+    id: 'MOURA-12MB105',
+    slug: 'bateria-moura-boat-105ah-12mb105',
+    title: 'Bateria Náutica Moura Boat 105Ah (12MB105)',
+    brand: 'Moura',
+    mpn: '12MB105',
+    price: 1350.0,
+    image: '/images/produtos/moura-nautica.jpg',
+    hasRealPhoto: true,
+    category: 'Vehicles & Parts > Vehicle Parts & Accessories > Watercraft Parts & Accessories',
+    description:
+      'Bateria Náutica Moura Boat 105Ah (12MB105) de dupla função (partida e serviço) com 12 meses de garantia oficial Moura. Entrega rápida em Salvador e retirada no STIEP. Valor à base de troca (casco).',
+  },
+  {
+    id: 'MOURA-12MB150',
+    slug: 'bateria-moura-boat-150ah-12mb150',
+    title: 'Bateria Náutica Moura Boat 150Ah (12MB150)',
+    brand: 'Moura',
+    mpn: '12MB150',
+    price: 1790.0,
+    image: '/images/produtos/moura-nautica.jpg',
+    hasRealPhoto: true,
+    category: 'Vehicles & Parts > Vehicle Parts & Accessories > Watercraft Parts & Accessories',
+    description:
+      'Bateria Náutica Moura Boat 150Ah (12MB150) para lanchas cabinadas, veleiros e bancos de serviço, com 12 meses de garantia oficial Moura. Entrega rápida em Salvador. Valor à base de troca (casco).',
+  },
+  {
+    id: 'MOURA-12MB220',
+    slug: 'bateria-moura-boat-220ah-12mb220',
+    title: 'Bateria Náutica Moura Boat 220Ah (12MB220)',
+    brand: 'Moura',
+    mpn: '12MB220',
+    price: 2190.0,
+    image: '/images/produtos/moura-nautica.jpg',
+    hasRealPhoto: true,
+    category: 'Vehicles & Parts > Vehicle Parts & Accessories > Watercraft Parts & Accessories',
+    description:
+      'Bateria Náutica Moura Boat 220Ah (12MB220) de alta capacidade para embarcações de grande porte, iates e bancos de serviço intensivo, com 12 meses de garantia oficial Moura. Valor à base de troca (casco).',
+  },
 ];
 
 const GOOGLE_CATEGORY =
@@ -174,7 +213,7 @@ const productRows = readyProducts.map((p) =>
     p.brand,
     p.mpn,
     'no',
-    GOOGLE_CATEGORY,
+    p.category || GOOGLE_CATEGORY,
   ].join('\t')
 );
 

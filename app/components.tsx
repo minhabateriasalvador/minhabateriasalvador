@@ -35,6 +35,7 @@ export function Header() {
         <a href="/bateria-heliar-salvador/">Bateria Heliar</a>
         <a href="/bateria-zetta-salvador/">Bateria Zetta</a>
         <a href="/bateria-start-stop-salvador/">Bateria Start-Stop</a>
+        <a href="/bateria-nautica-salvador/">Bateria Náutica</a>
         <a href="/servicos/">Entrega e Instalação</a>
         <a href="/duvidas/">Central de Dúvidas</a>
         <a href="/sobre-nos/">Nossa Loja</a>
@@ -61,6 +62,7 @@ export function Footer() {
       <a href="/bateria-heliar-salvador/">Bateria Heliar Salvador</a>
       <a href="/bateria-zetta-salvador/">Bateria Zetta Salvador</a>
       <a href="/bateria-start-stop-salvador/">Bateria Start-Stop Salvador</a>
+      <a href="/bateria-nautica-salvador/">Bateria Náutica Salvador</a>
       <a href="/servicos/">Entrega e Instalação Grátis</a>
       <a href="/duvidas/">Central de Dúvidas & Diagnóstico</a>
     </div>
