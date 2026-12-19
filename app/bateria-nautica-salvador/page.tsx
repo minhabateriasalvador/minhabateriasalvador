@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     url: `/${slug}/`,
     images: [
       {
-        url: '/images/moura-nautica-transparent.webp',
+        url: '/images/moura-nautica-transparent-v2.webp',
         width: 720,
         height: 720,
         alt: 'Bateria Náutica Moura Boat em Salvador',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['/images/moura-nautica-transparent.webp'],
+    images: ['/images/moura-nautica-transparent-v2.webp'],
   },
 };
 
@@ -107,7 +107,7 @@ export default function BateriaNauticaSalvadorPage() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Bateria Náutica Moura Boat em Salvador (105Ah, 150Ah e 220Ah)',
-    image: `${site.url}/images/moura-nautica-transparent.webp`,
+    image: `${site.url}/images/moura-nautica-transparent-v2.webp`,
     description,
     brand: {
       '@type': 'Brand',
@@ -175,7 +175,7 @@ export default function BateriaNauticaSalvadorPage() {
 
           <div className="inner-hero-image">
             <Image
-              src="/images/moura-nautica-transparent.webp"
+              src="/images/moura-nautica-transparent-v2.webp"
               alt="Bateria Náutica Moura Boat 105Ah, 150Ah e 220Ah em Salvador"
               width={360}
               height={360}
