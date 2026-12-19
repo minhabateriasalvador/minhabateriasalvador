@@ -146,7 +146,7 @@ const products = [
     brand: 'Moura',
     mpn: '12MB150',
     price: 1790.0,
-    image: '/images/produtos/moura-nautica.jpg',
+    image: '/images/produtos/moura-nautica-150ah.jpg',
     hasRealPhoto: true,
     category: 'Vehicles & Parts > Vehicle Parts & Accessories > Watercraft Parts & Accessories',
     description:
@@ -159,7 +159,7 @@ const products = [
     brand: 'Moura',
     mpn: '12MB220',
     price: 2190.0,
-    image: '/images/produtos/moura-nautica.jpg',
+    image: '/images/produtos/moura-nautica-220ah.jpg',
     hasRealPhoto: true,
     category: 'Vehicles & Parts > Vehicle Parts & Accessories > Watercraft Parts & Accessories',
     description:

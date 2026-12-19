@@ -318,7 +318,7 @@ export const catalogProducts: CatalogProduct[] = [
     warrantyMonths: 12,
     applications: ['Lanchas cabinadas', 'Veleiros', 'Bancos de serviço náutico', 'GPS, sonar, som e bombas de porão'],
     applicationSummary: 'Lanchas cabinadas, veleiros, bancos de serviço com som náutico, GPS e bombas de porão',
-    image: '/images/produtos/moura-nautica.jpg',
+    image: '/images/produtos/moura-nautica-150ah.jpg',
     brandPageHref: '/bateria-nautica-salvador/',
     brandPageLabel: 'Ver linha completa Moura Náutica',
     description:
@@ -344,7 +344,7 @@ export const catalogProducts: CatalogProduct[] = [
     warrantyMonths: 12,
     applications: ['Embarcações de grande porte', 'Iates', 'Motores náuticos pesados', 'Bancos de serviço intensivo'],
     applicationSummary: 'Embarcações de grande porte, iates, motores de alta potência e bancos de serviço intensivo',
-    image: '/images/produtos/moura-nautica.jpg',
+    image: '/images/produtos/moura-nautica-220ah.jpg',
     brandPageHref: '/bateria-nautica-salvador/',
     brandPageLabel: 'Ver linha completa Moura Náutica',
     description:
