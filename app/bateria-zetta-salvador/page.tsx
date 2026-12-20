@@ -123,13 +123,19 @@ export default function ZettaPage() {
           <div className="visual-showcase">
             <div className="visual-card">
               <Image src="/images/zetta-45a.webp" alt="Bateria Zetta 45Ah Z45D" width={160} height={160} />
-              <h4>Zetta 45Ah (Z45D)</h4>
+              <h4>Zetta 45Ah / 50Ah (Z45D / Z50D)</h4>
               <p>Ideal para carros compactos de entrada (Uno, Palio, Ka, Celta, Kwid, Corsa, Gol). Partida rápida e baixo custo.</p>
+              <a href="/produtos/bateria-zetta-50ah-z50d/" className="visual-card-link">
+                Ver Zetta 50Ah (Z50D) →
+              </a>
             </div>
             <div className="visual-card">
               <Image src="/images/produtos/zetta-60ah-v2.jpg" alt="Bateria Zetta 60Ah Z60D" width={160} height={160} />
               <h4>Zetta 60Ah (Z60D)</h4>
               <p>A campeã de vendas para hatches e sedans médios (Onix, HB20, Fox, Voyage, Sandero). Escolha preferida de motoristas de app.</p>
+              <a href="/produtos/bateria-zetta-60ah-z60d/" className="visual-card-link">
+                Ver Zetta 60Ah (Z60D) →
+              </a>
             </div>
             <div className="visual-card">
               <Image src="/images/zetta-70ah.webp" alt="Bateria Zetta 70Ah Z70D" width={160} height={160} />

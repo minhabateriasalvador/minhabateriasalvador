@@ -126,6 +126,9 @@ export default function HeliarPage() {
               <Image src="/images/produtos/heliar-60ah-v2.jpg" alt="Bateria Heliar Original PowerFrame" width={160} height={160} />
               <h4>Heliar Original PowerFrame</h4>
               <p>A linha mais usada pelas montadoras. Grade estampada com até 66% mais durabilidade e Socorro 24 Horas.</p>
+              <a href="/produtos/bateria-heliar-60ah-free-hg60hd/" className="visual-card-link">
+                Ver Heliar 60Ah (HG60HD) →
+              </a>
             </div>
             <div className="visual-card">
               <Image src="/images/heliar-efb.webp" alt="Bateria Heliar EFB Start-Stop" width={160} height={160} />

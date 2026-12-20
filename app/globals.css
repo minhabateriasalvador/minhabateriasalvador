@@ -31,6 +31,14 @@
 .spec-table tr:hover td{background:#f9fbfe}
 .badge-ah{display:inline-block;background:#eef4fd;color:var(--blue);border:1px solid #c7dcfa;padding:3px 8px;border-radius:6px;font-weight:800;font-size:.82rem}
 .app-cell{font-size:.85rem;color:var(--muted);max-width:320px;line-height:1.45}
+.table-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.table-product-link{display:inline-flex;align-items:center;gap:4px;background:#eef4fd;color:var(--blue);border:1px solid #c7dcfa;font-size:.78rem;font-weight:700;padding:7px 11px;border-radius:6px;transition:background .15s,border-color .15s}
+.table-product-link:hover{background:#dceafb;border-color:var(--blue)}
+.spec-model-link{color:var(--navy);text-decoration:underline;text-decoration-color:#c7dcfa;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
+.spec-model-link:hover{color:var(--blue);text-decoration-color:var(--blue)}
+.spec-product-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.spec-model-sublink{display:inline-flex;align-items:center;gap:3px;font-size:.75rem;font-weight:700;color:var(--blue);background:#eef4fd;padding:3px 8px;border-radius:5px;transition:background .15s}
+.spec-model-sublink:hover{background:#dceafb}
 .table-cta{display:inline-flex;align-items:center;gap:5px;background:var(--yellow);color:var(--deep);font-size:.8rem;font-weight:750;padding:8px 13px;border-radius:6px;transition:background .15s}
 .table-cta:hover{background:#ffe84e}
 
@@ -91,6 +99,12 @@ a.neighborhood-chip:hover{border-color:var(--blue);background:#edf4fc}
 .visual-card img{width:160px;height:160px;object-fit:contain;margin:0 auto 14px}
 .visual-card h4{font-size:1.05rem;color:var(--navy);margin-bottom:6px}
 .visual-card p{font-size:.84rem;color:var(--muted);margin:0}
+.visual-card-links{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.visual-card-link{display:inline-block;margin-top:12px;font-size:.82rem;font-weight:700;color:var(--blue);text-decoration:underline;text-underline-offset:3px;transition:color .15s}
+.visual-card-links .visual-card-link{margin-top:0}
+.visual-card-link:hover{color:var(--navy)}
+.inline-link{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-color:#93c5fd;text-underline-offset:2px;transition:color .15s,text-decoration-color .15s}
+.inline-link:hover{color:var(--navy);text-decoration-color:var(--navy)}
 
 
 @media(max-width:1000px){

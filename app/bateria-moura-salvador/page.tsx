@@ -126,11 +126,17 @@ export default function MouraPage() {
               <Image src="/images/moura-convencional.webp" alt="Bateria Moura Linha Convencional" width={160} height={160} />
               <h4>Moura Convencional</h4>
               <p>Para carros de passeio e SUVs de uso diário. 48Ah a 75Ah com até 24 meses de garantia.</p>
+              <a href="/produtos/bateria-moura-60ah-m60gd/" className="visual-card-link">
+                Ver Moura 60Ah (M60GD) →
+              </a>
             </div>
             <div className="visual-card">
               <Image src="/images/moura-efb.webp" alt="Bateria Moura EFB Start-Stop" width={160} height={160} />
               <h4>Moura EFB (Start-Stop)</h4>
               <p>Projetada para veículos com sistema Start-Stop padrão. Alta ciclagem e recarga dinâmica.</p>
+              <a href="/produtos/bateria-moura-60ah-efb-start-stop-mf60ad/" className="visual-card-link">
+                Ver Moura EFB 60Ah (MF60AD) →
+              </a>
             </div>
             <div className="visual-card">
               <Image src="/images/moura-agm2.webp" alt="Bateria Moura AGM Alta Performance" width={160} height={160} />

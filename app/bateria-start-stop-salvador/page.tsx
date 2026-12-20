@@ -124,6 +124,14 @@ export default function StartStopPage() {
               <Image src="/images/moura-efb.webp" alt="Bateria EFB Start-Stop" width={160} height={160} />
               <h4>Tecnologia EFB (Enhanced Flooded)</h4>
               <p>Ideal para carros nacionais flex com Start-Stop convencional (Nivus, T-Cross, Renegade Flex, Toro, Pulse, Tracker). Alta ciclagem e recarga rápida.</p>
+              <div className="visual-card-links">
+                <a href="/produtos/bateria-moura-60ah-efb-start-stop-mf60ad/" className="visual-card-link">
+                  Ver Moura EFB 60Ah →
+                </a>
+                <a href="/produtos/bateria-moura-72ah-efb-start-stop-mf72ld/" className="visual-card-link">
+                  Ver Moura EFB 72Ah →
+                </a>
+              </div>
             </div>
             <div className="visual-card">
               <Image src="/images/moura-agm2.webp" alt="Bateria AGM Start-Stop" width={160} height={160} />

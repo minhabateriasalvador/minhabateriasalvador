@@ -117,7 +117,17 @@ export function Breadcrumbs({ items }: { items: { name: string; url: string }[] 
   );
 }
 
-export function SpecTable({ models, brandName }: { models: { code: string; capacity: string; cca: string; application: string; warranty: string }[]; brandName: string }) {
+export type SpecTableModel = {
+  code: string;
+  capacity: string;
+  cca: string;
+  application: string;
+  warranty: string;
+  productSlug?: string;
+  productLinks?: { label: string; slug: string }[];
+};
+
+export function SpecTable({ models, brandName }: { models: SpecTableModel[]; brandName: string }) {
   return (
     <div className="table-wrapper">
       <table className="spec-table">
@@ -135,22 +145,46 @@ export function SpecTable({ models, brandName }: { models: { code: string; capac
         <tbody>
           {models.map((m) => (
             <tr key={m.code}>
-              <td><strong>{m.code}</strong></td>
+              <td>
+                {m.productSlug ? (
+                  <a href={`/produtos/${m.productSlug}/`} className="spec-model-link">
+                    <strong>{m.code}</strong>
+                  </a>
+                ) : (
+                  <strong>{m.code}</strong>
+                )}
+                {m.productLinks && m.productLinks.length > 0 && (
+                  <div className="spec-product-links">
+                    {m.productLinks.map((pl) => (
+                      <a key={pl.slug} href={`/produtos/${pl.slug}/`} className="spec-model-sublink">
+                        {pl.label} <ArrowUpRight size={12} aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
+                )}
+              </td>
               <td><span className="badge-ah">{m.capacity}</span></td>
               <td>{m.cca}</td>
               <td className="app-cell">{m.application}</td>
               <td>{m.warranty}</td>
               <td>
-                <a
-                  href={whatsapp(`${brandName} ${m.code}`)}
-                  className="table-cta"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-contact="whatsapp"
-                  data-location="spec-table"
-                >
-                  Consultar Preço <ArrowUpRight size={14} />
-                </a>
+                <div className="table-actions">
+                  {m.productSlug && (
+                    <a href={`/produtos/${m.productSlug}/`} className="table-product-link">
+                      Ver produto <ArrowUpRight size={13} aria-hidden="true" />
+                    </a>
+                  )}
+                  <a
+                    href={whatsapp(`${brandName} ${m.code}`)}
+                    className="table-cta"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-contact="whatsapp"
+                    data-location="spec-table"
+                  >
+                    Consultar Preço <ArrowUpRight size={14} />
+                  </a>
+                </div>
               </td>
             </tr>
           ))}

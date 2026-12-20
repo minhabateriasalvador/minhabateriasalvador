@@ -173,7 +173,11 @@ export default function ServicesPage() {
               </div>
               <h3>1. Entrega Expressa no Local</h3>
               <p>
-                Informou o endereço e o modelo do veículo? Nossa equipe de prontidão sai da nossa central no STIEP direto para o seu ponto em Salvador em até 50 minutos.
+                Informou o endereço e o modelo do veículo? Nossa equipe de prontidão sai da nossa central no STIEP direto para bairros como{' '}
+                <a href="/bairros/imbui/" className="inline-link">Imbuí</a>,{' '}
+                <a href="/bairros/pituba/" className="inline-link">Pituba</a>,{' '}
+                <a href="/bairros/caminho-das-arvores/" className="inline-link">Caminho das Árvores</a> e{' '}
+                <a href="/bairros/paralela/" className="inline-link">Paralela</a>, chegando ao seu ponto em Salvador em até 50 minutos.
               </p>
             </div>
 
@@ -218,7 +222,10 @@ export default function ServicesPage() {
               Muitos motoristas trocam a bateria sem necessidade quando o verdadeiro problema é uma falha no alternador, correia frouxa ou fuga de corrente no chicote elétrico.
             </p>
             <p>
-              Ao chamar a <strong>Minha Bateria Salvador</strong>, nosso técnico realiza na sua frente a aferição completa dos parâmetros elétricos essenciais:
+              Seja na garagem de casa em <a href="/bairros/brotas/" className="inline-link">Brotas</a> ou no{' '}
+              <a href="/bairros/rio-vermelho/" className="inline-link">Rio Vermelho</a>, próximo à orla na{' '}
+              <a href="/bairros/barra/" className="inline-link">Barra</a> ou em{' '}
+              <a href="/bairros/itapua/" className="inline-link">Itapuã</a>, ao chamar a <strong>Minha Bateria Salvador</strong> nosso técnico realiza na sua frente a aferição completa dos parâmetros elétricos essenciais:
             </p>
             <ul className="service-checklist">
               <li>

@@ -112,10 +112,20 @@ export const brandPages = {
     warranty: 'Até 24 meses de garantia oficial de fábrica com assistência nacional',
     badge: 'LÍDER EM CONFIANÇA',
     models: [
-      { code: 'M48FD / M50ED', capacity: '48 Ah / 50 Ah', cca: '380 A', application: 'Gol, Uno, Ka, Mobi, Kwid, Up, C3, 208', warranty: '24 meses' },
-      { code: 'M60GD / M60GE', capacity: '60 Ah', cca: '440 A', application: 'Onix, Prisma, HB20, Corolla, Civic, Fox, Argo, Polo, Renegade Flex', warranty: '24 meses' },
-      { code: 'M70KD / M75LD', capacity: '70 Ah / 75 Ah', cca: '580 A', application: 'Compass Flex, Toro, Hilux, Ranger, S10, Pajero, Duster', warranty: '24 meses' },
-      { code: 'Moura EFB (Start-Stop)', capacity: '60 Ah / 72 Ah', cca: '560 A - 680 A', application: 'Nivus, T-Cross, Renegade, Compass, Toro, Tracker, Pulse, Fastback', warranty: '24 meses' },
+      { code: 'M48FD / M50ED', capacity: '48 Ah / 50 Ah', cca: '380 A', application: 'Gol, Uno, Ka, Mobi, Kwid, Up, C3, 208', warranty: '24 meses', productSlug: 'bateria-moura-50ah-m50ed' },
+      { code: 'M60GD / M60GE', capacity: '60 Ah', cca: '440 A', application: 'Onix, Prisma, HB20, Corolla, Civic, Fox, Argo, Polo, Renegade Flex', warranty: '24 meses', productSlug: 'bateria-moura-60ah-m60gd' },
+      { code: 'M70KD / M75LD', capacity: '70 Ah / 75 Ah', cca: '580 A', application: 'Compass Flex, Toro, Hilux, Ranger, S10, Pajero, Duster', warranty: '24 meses', productSlug: 'bateria-moura-75ah-m75ld-m75ad' },
+      {
+        code: 'Moura EFB (Start-Stop)',
+        capacity: '60 Ah / 72 Ah',
+        cca: '560 A - 680 A',
+        application: 'Nivus, T-Cross, Renegade, Compass, Toro, Tracker, Pulse, Fastback',
+        warranty: '24 meses',
+        productLinks: [
+          { label: 'EFB 60Ah (MF60AD)', slug: 'bateria-moura-60ah-efb-start-stop-mf60ad' },
+          { label: 'EFB 72Ah (MF72LD)', slug: 'bateria-moura-72ah-efb-start-stop-mf72ld' },
+        ],
+      },
       { code: 'Moura AGM (Start-Stop)', capacity: '70 Ah / 80 Ah / 92 Ah', cca: '760 A - 850 A', application: 'BMW, Mercedes-Benz, Audi, Volvo, Ranger Diesel, Compass Diesel', warranty: '24 meses' },
       { code: 'Moura Moto (MA Series)', capacity: '5 Ah a 12 Ah', cca: '50 A - 120 A', application: 'Honda CG, Biz, Bros, Yamaha Fazer, Factor, PCX, NMax', warranty: '6 meses' },
     ],
@@ -138,7 +148,7 @@ export const brandPages = {
     badge: 'TECNOLOGIA AVANÇADA',
     models: [
       { code: 'Heliar Original 50Ah', capacity: '50 Ah', cca: '400 A', application: 'Etios, Yaris, March, Versa, Fit, City, HB20 1.0', warranty: '24 meses' },
-      { code: 'Heliar Original 60Ah', capacity: '60 Ah', cca: '480 A', application: 'Onix, Prisma, Creta, Kicks, Duster, Sandero, Corolla, Civic', warranty: '24 meses' },
+      { code: 'Heliar Original 60Ah (HG60HD)', capacity: '60 Ah', cca: '480 A', application: 'Onix, Prisma, Creta, Kicks, Duster, Sandero, Corolla, Civic', warranty: '24 meses', productSlug: 'bateria-heliar-60ah-free-hg60hd' },
       { code: 'Heliar Original 75Ah', capacity: '75 Ah', cca: '620 A', application: 'Pickups médias, SUVs, Vans e veículos utilitários', warranty: '24 meses' },
       { code: 'Heliar EFB Start-Stop', capacity: '60 Ah / 72 Ah', cca: '580 A - 700 A', application: 'Veículos com sistema Start-Stop nacional e importado', warranty: '24 meses' },
       { code: 'Heliar AGM Start-Stop', capacity: '70 Ah / 80 Ah / 95 Ah', cca: '760 A - 850 A', application: 'Veículos premium com frenagem regenerativa e alta demanda elétrica', warranty: '24 meses' },
@@ -160,9 +170,9 @@ export const brandPages = {
     warranty: '12 a 15 meses de garantia de fábrica',
     badge: 'MELHOR CUSTO-BENEFÍCIO',
     models: [
-      { code: 'Zetta 45Ah (Z45D)', capacity: '45 Ah', cca: '360 A', application: 'Celta, Classic, Uno, Palio, Ka antigo, Kwid, Clio', warranty: '12 a 15 meses' },
-      { code: 'Zetta 60Ah (Z60D)', capacity: '60 Ah', cca: '400 A', application: 'Onix, Prisma, HB20, Fox, Voyage, Gol G5/G6, Sandero, Logan', warranty: '12 a 15 meses' },
-      { code: 'Zetta 70Ah (Z70D)', capacity: '70 Ah', cca: '500 A', application: 'Sedans médios, utilitários leves e carros com som automotivo moderado', warranty: '12 a 15 meses' },
+      { code: 'Zetta 45Ah / 50Ah (Z45D / Z50D)', capacity: '45 Ah / 50 Ah', cca: '360 A', application: 'Celta, Classic, Uno, Palio, Ka antigo, Kwid, Clio', warranty: '18 meses', productSlug: 'bateria-zetta-50ah-z50d' },
+      { code: 'Zetta 60Ah (Z60D)', capacity: '60 Ah', cca: '400 A', application: 'Onix, Prisma, HB20, Fox, Voyage, Gol G5/G6, Sandero, Logan', warranty: '18 meses', productSlug: 'bateria-zetta-60ah-z60d' },
+      { code: 'Zetta 70Ah (Z70D)', capacity: '70 Ah', cca: '500 A', application: 'Sedans médios, utilitários leves e carros com som automotivo moderado', warranty: '18 meses' },
     ],
     faqs: [
       { question: 'A bateria Zetta é mesmo fabricada pela Moura?', answer: 'Sim! A Zetta é a segunda linha oficial do grupo Acumuladores Moura S.A., fabricada nas mesmas instalações industriais e seguindo os padrões do Inmetro e da fábrica Moura.' },
@@ -181,8 +191,8 @@ export const brandPages = {
     warranty: 'Até 24 meses de garantia de fábrica',
     badge: 'ALTA TECNOLOGIA EFB / AGM',
     models: [
-      { code: 'Moura / Heliar EFB 60Ah', capacity: '60 Ah', cca: '560 A - 580 A', application: 'Nivus TSI, T-Cross TSI, Polo TSI, Tracker Turbo, Onix Premier, Renegade Flex', warranty: '24 meses' },
-      { code: 'Moura / Heliar EFB 72Ah', capacity: '72 Ah', cca: '680 A - 700 A', application: 'Compass Flex, Toro Flex, Pulse, Fastback, Corolla Cross, Duster Turbo', warranty: '24 meses' },
+      { code: 'Moura / Heliar EFB 60Ah', capacity: '60 Ah', cca: '560 A - 580 A', application: 'Nivus TSI, T-Cross TSI, Polo TSI, Tracker Turbo, Onix Premier, Renegade Flex', warranty: '24 meses', productSlug: 'bateria-moura-60ah-efb-start-stop-mf60ad' },
+      { code: 'Moura / Heliar EFB 72Ah', capacity: '72 Ah', cca: '680 A - 700 A', application: 'Compass Flex, Toro Flex, Pulse, Fastback, Corolla Cross, Duster Turbo', warranty: '24 meses', productSlug: 'bateria-moura-72ah-efb-start-stop-mf72ld' },
       { code: 'Moura / Heliar AGM 70Ah / 80Ah', capacity: '70 Ah - 80 Ah', cca: '760 A - 800 A', application: 'Jeep Compass Diesel, Commander, BMW Série 3, Mercedes C-Class, Audi A3/A4', warranty: '24 meses' },
       { code: 'Moura / Heliar AGM 92Ah / 95Ah', capacity: '92 Ah - 95 Ah', cca: '850 A', application: 'SUVs grandes de luxo: Porsche, Range Rover, Volvo XC60/XC90, Audi Q5/Q7', warranty: '24 meses' },
     ],
