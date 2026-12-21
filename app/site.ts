@@ -9,7 +9,7 @@ export const site = {
   reviews: 'https://g.page/r/CYW5cmQjz2TREBM/review',
   googleSearch: 'https://www.google.com/search?q=Minha+Bateria+Salvador',
   googleReviewsPopup: 'https://www.google.com/search?q=Minha+Bateria+Salvador#lrd=0x7161b1f6bcbae1d:0xd164cf236472b985,1,,,,',
-  reviewsCount: 324,
+  reviewsCount: 330,
   ratingValue: '5.0',
 };
 
