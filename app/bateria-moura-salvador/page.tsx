@@ -176,7 +176,9 @@ export default function MouraPage() {
         <section>
           <h2>Tabela de Modelos e Amperagens Moura</h2>
           <p>
-            Confira as especificações das baterias Moura disponíveis para pronta-entrega. Se tiver dúvida sobre o modelo ideal para o seu veículo, nossa equipe confirma a aplicação exata via WhatsApp:
+            Confira as especificações das baterias Moura disponíveis para pronta-entrega. Para embarcações, veja também nossa página de{' '}
+            <a href="/bateria-nautica-salvador/" className="inline-link">Bateria Náutica Moura Boat em Salvador</a>{' '}
+            (105Ah, 150Ah e 220Ah). Se tiver dúvida sobre o modelo ideal para o seu veículo, nossa equipe confirma a aplicação exata via WhatsApp:
           </p>
           <SpecTable models={pageData.models} brandName={pageData.brandName} />
         </section>

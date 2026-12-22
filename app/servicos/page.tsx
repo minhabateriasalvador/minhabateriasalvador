@@ -222,7 +222,8 @@ export default function ServicesPage() {
               Muitos motoristas trocam a bateria sem necessidade quando o verdadeiro problema é uma falha no alternador, correia frouxa ou fuga de corrente no chicote elétrico.
             </p>
             <p>
-              Seja na garagem de casa em <a href="/bairros/brotas/" className="inline-link">Brotas</a> ou no{' '}
+              Seja na garagem de casa em <a href="/bairros/brotas/" className="inline-link">Brotas</a>, na{' '}
+              <a href="/bairros/graca/" className="inline-link">Graça</a> ou no{' '}
               <a href="/bairros/rio-vermelho/" className="inline-link">Rio Vermelho</a>, próximo à orla na{' '}
               <a href="/bairros/barra/" className="inline-link">Barra</a> ou em{' '}
               <a href="/bairros/itapua/" className="inline-link">Itapuã</a>, ao chamar a <strong>Minha Bateria Salvador</strong> nosso técnico realiza na sua frente a aferição completa dos parâmetros elétricos essenciais:

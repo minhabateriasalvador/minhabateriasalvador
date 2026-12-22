@@ -41,6 +41,7 @@ const nauticalSpecs = [
     cca: '750 A',
     application: 'Lanchas pequenas e médias, barcos de passeio, pesca esportiva e serviços auxiliares',
     warranty: '12 meses',
+    productSlug: 'bateria-moura-boat-105ah-12mb105',
   },
   {
     code: 'Moura Boat 150Ah (12MB150)',
@@ -48,6 +49,7 @@ const nauticalSpecs = [
     cca: '950 A',
     application: 'Lanchas cabinadas, veleiros, bancos de serviço com som náutico, GPS e bombas de porão',
     warranty: '12 meses',
+    productSlug: 'bateria-moura-boat-150ah-12mb150',
   },
   {
     code: 'Moura Boat 220Ah (12MB220)',
@@ -55,6 +57,7 @@ const nauticalSpecs = [
     cca: '1150 A',
     application: 'Embarcações de grande porte, iates, motores de alta potência e bancos de serviço intensivo',
     warranty: '12 meses',
+    productSlug: 'bateria-moura-boat-220ah-12mb220',
   },
 ];
 
