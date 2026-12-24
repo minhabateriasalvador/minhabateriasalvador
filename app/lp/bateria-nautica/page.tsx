@@ -265,9 +265,9 @@ f.parentNode.insertBefore(j,f);
             <div className="hero-visual">
               <Image
                 className="hero-image"
-                src="/images/nautica/hero-bateria-nautica-cutout.webp"
+                src="/images/nautica/hero-bateria-nautica-onda-turquesa.webp"
                 width={550}
-                height={375}
+                height={529}
                 sizes="(max-width: 760px) 95vw, 52vw"
                 priority
                 alt="Bateria Náutica Moura Boat 12MB105 em Salvador para lanchas, barcos e embarcações"
