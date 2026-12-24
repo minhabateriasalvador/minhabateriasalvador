@@ -267,7 +267,7 @@ f.parentNode.insertBefore(j,f);
                 className="hero-image"
                 src="/images/nautica/hero-bateria-nautica-cutout.webp"
                 width={550}
-                height={384}
+                height={375}
                 sizes="(max-width: 760px) 95vw, 52vw"
                 priority
                 alt="Bateria Náutica Moura Boat 12MB105 em Salvador para lanchas, barcos e embarcações"
