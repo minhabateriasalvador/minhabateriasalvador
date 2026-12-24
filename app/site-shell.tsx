@@ -75,6 +75,8 @@ function isLandingPage(pathname: string | null): boolean {
   }
   return (
     pathname === '/lp' ||
+    pathname === '/bateria-nautica' ||
+    pathname === '/bateria-nautica/' ||
     pathname === '/bateria-salvador-bing' ||
     (pathname ? pathname.startsWith('/lp') || pathname.startsWith('/bateria-salvador-bing') : false)
   );

@@ -52,6 +52,26 @@ const nextConfig: NextConfig = {
         ],
         destination: '/lp/',
       },
+      {
+        source: '/bateria-nautica',
+        has: [
+          {
+            type: 'host',
+            value: 'lp.minhabateriasalvador.com.br',
+          },
+        ],
+        destination: '/lp/bateria-nautica/',
+      },
+      {
+        source: '/bateria-nautica/',
+        has: [
+          {
+            type: 'host',
+            value: 'lp.minhabateriasalvador.com.br',
+          },
+        ],
+        destination: '/lp/bateria-nautica/',
+      },
     ];
   },
 };

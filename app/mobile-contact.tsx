@@ -27,7 +27,12 @@ export function MobileContact() {
   const [isVisible, setIsVisible] = useState(false);
   const pathname = usePathname();
   const isBing = pathname === '/bateria-salvador-bing' || (pathname ? pathname.startsWith('/bateria-salvador-bing') : false);
-  const isLp = pathname === '/lp' || (pathname ? pathname.startsWith('/lp') : false) || isBing;
+  const isLp =
+    pathname === '/lp' ||
+    pathname === '/bateria-nautica' ||
+    pathname === '/bateria-nautica/' ||
+    (pathname ? pathname.startsWith('/lp') : false) ||
+    isBing;
 
   useEffect(() => {
     // Se o usuário prefere movimento reduzido, exibe direto
