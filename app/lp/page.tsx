@@ -107,7 +107,7 @@ window.dataLayer = window.dataLayer || [];
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;
-var host = (w.location.hostname === 'localhost' || w.location.hostname === '127.0.0.1') ? 'https://www.googletagmanager.com' : '/metrik';
+var host = (w.location.hostname === 'lp.minhabateria.com.br') ? '/metrik' : 'https://www.googletagmanager.com';
 j.src = host + '/gtm.js?id='+i+dl;
 j.onerror = function() {
   var fb = d.createElement(s);
