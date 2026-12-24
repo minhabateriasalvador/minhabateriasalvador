@@ -227,7 +227,7 @@ export default async function BairroPage({ params }: PageProps) {
         <section style={{ marginTop: '38px' }}>
           <h2>Marcas e modelos disponíveis para entrega em {bairro.name}</h2>
           <p>
-            Trabalhamos com estoque novo e garantia oficial de fábrica para carros de passeio, SUVs, picapes, motos e veículos Start-Stop:
+            Trabalhamos com estoque novo e garantia oficial de fábrica para carros de passeio, SUVs, picapes, caminhões, embarcações e veículos Start-Stop:
           </p>
           <div style={{ marginTop: '18px', display: 'flex', flexWrap: 'wrap', gap: '18px' }}>
             <a href="/bateria-moura-salvador/" className="text-link">

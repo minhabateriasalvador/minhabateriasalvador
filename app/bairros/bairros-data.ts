@@ -256,7 +256,7 @@ export const bairrosPages: BairroPageData[] = [
       'Acesso imediato ao STIEP e Pituba',
     ],
     localContext:
-      'Vizinho imediato da nossa loja física no STIEP, o Costa Azul conta com chegada expressa e cobertura completa para carros, SUVs e motos. A proximidade da orla exige cuidado especial com oxidação nos terminais — fazemos a limpeza técnica e o teste de alternador na hora.',
+      'Vizinho imediato da nossa loja física no STIEP, o Costa Azul conta com chegada expressa e cobertura completa para carros, SUVs e picapes. A proximidade da orla exige cuidado especial com oxidação nos terminais — fazemos a limpeza técnica e o teste de alternador na hora.',
     commonScenarios: [
       'Chegada expressa em condomínios residenciais ao redor do Parque Costa Azul',
       'Limpeza de zinabre e troca preventiva em carros expostos à maresia',
@@ -348,7 +348,7 @@ export const bairrosPages: BairroPageData[] = [
     commonScenarios: [
       'Socorro rápido no estacionamento do Centro de Convenções e restaurantes da orla',
       'Troca de bateria em domicílio na Av. Jorge Amado e Marback',
-      'Atendimento para carros de passeio, aplicativos, SUVs e motos',
+      'Atendimento para carros de passeio, aplicativos, SUVs e utilitários',
     ],
     faqs: [
       {
@@ -408,7 +408,7 @@ export const bairrosPages: BairroPageData[] = [
       {
         question: 'Quais marcas vocês levam no Imbuí?',
         answer:
-          'Trabalhamos com Moura, Heliar, Zetta (2ª linha Moura), Onbat e Kondor para carros, SUVs, motos e veículos Start-Stop.',
+          'Trabalhamos com Moura, Heliar, Zetta (2ª linha Moura), Onbat e Kondor para carros, SUVs, utilitários e veículos Start-Stop.',
       },
     ],
   },

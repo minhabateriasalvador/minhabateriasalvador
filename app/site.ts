@@ -127,7 +127,18 @@ export const brandPages = {
         ],
       },
       { code: 'Moura AGM (Start-Stop)', capacity: '70 Ah / 80 Ah / 92 Ah', cca: '760 A - 850 A', application: 'BMW, Mercedes-Benz, Audi, Volvo, Ranger Diesel, Compass Diesel', warranty: '24 meses' },
-      { code: 'Moura Moto (MA Series)', capacity: '5 Ah a 12 Ah', cca: '50 A - 120 A', application: 'Honda CG, Biz, Bros, Yamaha Fazer, Factor, PCX, NMax', warranty: '6 meses' },
+      {
+        code: 'Moura Boat (Náutica)',
+        capacity: '105 Ah / 150 Ah / 220 Ah',
+        cca: '750 A - 1150 A',
+        application: 'Lanchas, barcos, veleiros e bancos de serviço náutico',
+        warranty: '12 meses',
+        productLinks: [
+          { label: 'Boat 105Ah (12MB105)', slug: 'bateria-moura-boat-105ah-12mb105' },
+          { label: 'Boat 150Ah (12MB150)', slug: 'bateria-moura-boat-150ah-12mb150' },
+          { label: 'Boat 220Ah (12MB220)', slug: 'bateria-moura-boat-220ah-12mb220' },
+        ],
+      },
     ],
     faqs: [
       { question: 'Qual é o prazo de garantia da bateria Moura?', answer: 'A linha automotiva Moura (convencional e Start-Stop) conta com garantia oficial de até 24 meses de fábrica, com cobertura e assistência técnica em todo o território nacional.' },

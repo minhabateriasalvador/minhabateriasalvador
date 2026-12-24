@@ -68,7 +68,7 @@ const products = [
   { name: 'Moura convencional', image: 'moura-convencional.webp', tag: 'CARROS E SUVs', text: 'A partida mais confiável para seu dia a dia. Aplicações para veículos nacionais e importados.' },
   { name: 'Moura EFB', image: 'moura-efb.webp', tag: 'START-STOP', text: 'Tecnologia reforçada para veículos com sistema Start-Stop de fábrica.' },
   { name: 'Moura AGM', image: 'moura-agm.webp', tag: 'START-STOP PREMIUM', text: 'Alta absorção e desempenho elétrico máximo para SUVs e sedans modernos.' },
-  { name: 'Moura para moto', image: 'moura-moto.webp', tag: 'MOTOS E SCOOTERS', text: 'Partida instantânea e resistência máxima a vibrações para sua motocicleta.' },
+  { name: 'Moura Náutica (Boat)', image: 'moura-nautica-transparent-v2.webp', tag: 'LINHA NÁUTICA', text: 'Dupla função (partida e serviço) com alta resistência a vibrações e maresia para lanchas e barcos.' },
 ];
 
 export default function BingLandingPage() {
@@ -230,7 +230,7 @@ f.parentNode.insertBefore(j,f);
             <div className="section-heading centered">
               <p className="eyebrow">CATÁLOGO DE BATERIAS</p>
               <h2>Qual é o seu veículo?<br className="mobile-break" /> Temos a bateria certa a pronta-entrega.</h2>
-              <p>Trabalhamos com as melhores marcas do mercado nacional para carros, motos, SUVs e veículos comerciais.</p>
+              <p>Trabalhamos com as melhores marcas do mercado nacional para carros, SUVs, embarcações e veículos comerciais.</p>
             </div>
 
             <div className="catalog-grid">

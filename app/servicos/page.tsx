@@ -275,7 +275,7 @@ export default function ServicesPage() {
             <a href="/" className="authority-link-card">
               <div>
                 <strong>Catálogo Completo de Baterias</strong>
-                <span>Visite nossa página inicial para consultar baterias de 40Ah a 220Ah para carros, motos, caminhões e barcos.</span>
+                <span>Visite nossa página inicial para consultar baterias de 40Ah a 220Ah para carros, SUVs, caminhões e barcos.</span>
               </div>
               <span className="link-arrow">Ver Catálogo Geral <ArrowUpRight size={15} /></span>
             </a>

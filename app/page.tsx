@@ -14,7 +14,7 @@ const products = [
   { name: 'Moura convencional', image: 'moura-convencional.webp', tag: 'CARROS E SUVs', text: 'A partida que acompanha sua rotina. Consulte a capacidade indicada para seu carro.' },
   { name: 'Moura EFB', image: 'moura-efb.webp', tag: 'START-STOP', text: 'Para aplicações Start-Stop que exigem tecnologia EFB. Confirme a compatibilidade.' },
   { name: 'Moura AGM', image: 'moura-agm.webp', tag: 'START-STOP', text: 'Tecnologia AGM para aplicações específicas e sistemas elétricos mais exigentes.' },
-  { name: 'Moura para moto', image: 'moura-moto.webp', tag: 'MOTOS E SCOOTERS', text: 'Energia para seguir sobre duas rodas. Encontre a aplicação para sua motocicleta.' },
+  { name: 'Moura Náutica (Boat)', image: 'moura-nautica-transparent-v2.webp', tag: 'LINHA NÁUTICA', text: 'Dupla função para partida e equipamentos de bordo em lanchas, barcos e embarcações.' },
 ];
 
 export default function Home() {
