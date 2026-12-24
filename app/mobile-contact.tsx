@@ -27,12 +27,12 @@ export function MobileContact() {
   const [isVisible, setIsVisible] = useState(false);
   const pathname = usePathname();
   const isBing = pathname === '/bateria-salvador-bing' || (pathname ? pathname.startsWith('/bateria-salvador-bing') : false);
-  const isLp =
-    pathname === '/lp' ||
+  const isNauticaLp =
     pathname === '/bateria-nautica' ||
     pathname === '/bateria-nautica/' ||
-    (pathname ? pathname.startsWith('/lp') : false) ||
-    isBing;
+    pathname === '/lp/bateria-nautica' ||
+    pathname === '/lp/bateria-nautica/';
+  const isLp = pathname === '/lp' || isNauticaLp || (pathname ? pathname.startsWith('/lp') : false) || isBing;
 
   useEffect(() => {
     // Se o usuário prefere movimento reduzido, exibe direto
@@ -61,7 +61,10 @@ export function MobileContact() {
   }, []);
 
   const sourceName = isBing ? 'Bing' : 'Google';
-  const lpWhatsAppUrl = `https://api.whatsapp.com/send?phone=${site.phone}&text=${encodeURIComponent(`Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria`)}`;
+  const lpMessage = isNauticaLp
+    ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria náutica`
+    : `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria`;
+  const lpWhatsAppUrl = `https://api.whatsapp.com/send?phone=${site.phone}&text=${encodeURIComponent(lpMessage)}`;
 
   return (
     <div
