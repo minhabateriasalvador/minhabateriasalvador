@@ -256,19 +256,21 @@ f.parentNode.insertBefore(j,f);
               </div>
               <p className="hero-note">
                 <Check size={16} aria-hidden="true" />
-                <strong>Nota {site.ratingValue} no Google</strong> com mais de {site.reviewsCount} avaliações reais • Garantia oficial Moura Boat
+                <span>
+                  <strong>Nota {site.ratingValue} no Google</strong> ({site.reviewsCount}+ avaliações reais) • Garantia oficial Moura Boat
+                </span>
               </p>
             </div>
 
             <div className="hero-visual">
               <Image
                 className="hero-image"
-                src="/images/nautica/hero-bateria-nautica.jpg"
-                width={547}
-                height={407}
+                src="/images/nautica/hero-bateria-nautica-cutout.webp"
+                width={550}
+                height={384}
                 sizes="(max-width: 760px) 95vw, 52vw"
                 priority
-                alt="Bateria Náutica Moura Boat em Salvador para lanchas, barcos e embarcações"
+                alt="Bateria Náutica Moura Boat 12MB105 em Salvador para lanchas, barcos e embarcações"
               />
               <div className="hero-service">
                 <span className="icon-box"><Anchor size={24} /></span>
