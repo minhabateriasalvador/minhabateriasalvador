@@ -253,7 +253,17 @@ f.parentNode.insertBefore(j,f);
                       <span className="label">CAPACIDADES MAIS PEDIDAS</span>
                       <div className="chips">
                         {category.capacities.map((cap) => (
-                          <span key={cap}>{cap}</span>
+                          <a
+                            key={cap}
+                            href={lpWhatsapp(`${category.subject} ${cap}`)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-contact="whatsapp"
+                            data-location={`lp-chip-${i}`}
+                            aria-label={`Solicitar orçamento de ${category.name.toLowerCase()} ${cap} no WhatsApp`}
+                          >
+                            {cap}
+                          </a>
                         ))}
                       </div>
                     </div>

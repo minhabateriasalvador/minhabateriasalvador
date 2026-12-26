@@ -15,9 +15,14 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(new URL('/lp/bateria-nautica/', request.url));
   }
 
+  // Se o acesso vier pelo subdomínio lp em '/bateria-moura', carrega a LP Moura
+  if (host.startsWith('lp.') && (pathname === '/bateria-moura' || pathname === '/bateria-moura/')) {
+    return NextResponse.rewrite(new URL('/lp/bateria-moura/', request.url));
+  }
+
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ['/', '/bateria-nautica', '/bateria-nautica/'],
+  matcher: ['/', '/bateria-nautica', '/bateria-nautica/', '/bateria-moura', '/bateria-moura/'],
 };

@@ -1607,5 +1607,31 @@ html, body, .landing-page {
   }
 }
 
+/* Chips de Amperagem Clicáveis (CRO / Clarity dead-click fix) */
+.chips a {
+  display: inline-flex;
+  align-items: center;
+  background: var(--yellow);
+  color: #062048;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-weight: 750;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+.chips a:hover {
+  background: #ffe84e;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(255, 218, 0, 0.25);
+}
+@media (max-width: 600px) {
+  .chips a {
+    font-size: 0.8rem;
+    padding: 5px 9px;
+  }
+}
+
+
 
 
