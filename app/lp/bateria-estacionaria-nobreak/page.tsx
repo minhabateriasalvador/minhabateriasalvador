@@ -232,7 +232,7 @@ f.parentNode.insertBefore(j,f);
           <div className="container hero-grid">
             <div className="hero-copy">
               <p className="eyebrow">
-                PRONTA-ENTREGA EM SALVADOR • PESSOA FÍSICA E EMPRESAS (NF-e)
+                SALVADOR • PRONTA-ENTREGA E NF-e
               </p>
               <h1 className="lp-hero-title">
                 Baterias para <span className="lp-yellow">Nobreak e Estacionárias</span> em Salvador —{' '}

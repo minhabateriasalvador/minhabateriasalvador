@@ -245,7 +245,7 @@ f.parentNode.insertBefore(j,f);
           <div className="container hero-grid">
             <div className="hero-copy">
               <p className="eyebrow">
-                ENTREGA E INSTALAÇÃO GRÁTIS EM ATÉ 50 MIN EM SALVADOR
+                MOURA SALVADOR • ENTREGA EM ATÉ 50 MIN
               </p>
               <h1 className="lp-hero-title">
                 Bateria Moura Original em Salvador —{' '}
