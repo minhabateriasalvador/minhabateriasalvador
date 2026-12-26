@@ -20,9 +20,25 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(new URL('/lp/bateria-moura/', request.url));
   }
 
+  // Se o acesso vier pelo subdomínio lp em '/bateria-estacionaria-nobreak', carrega a LP Nobreak/Estacionária
+  if (
+    host.startsWith('lp.') &&
+    (pathname === '/bateria-estacionaria-nobreak' || pathname === '/bateria-estacionaria-nobreak/')
+  ) {
+    return NextResponse.rewrite(new URL('/lp/bateria-estacionaria-nobreak/', request.url));
+  }
+
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ['/', '/bateria-nautica', '/bateria-nautica/', '/bateria-moura', '/bateria-moura/'],
+  matcher: [
+    '/',
+    '/bateria-nautica',
+    '/bateria-nautica/',
+    '/bateria-moura',
+    '/bateria-moura/',
+    '/bateria-estacionaria-nobreak',
+    '/bateria-estacionaria-nobreak/',
+  ],
 };

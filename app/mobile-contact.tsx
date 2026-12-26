@@ -37,7 +37,18 @@ export function MobileContact() {
     pathname === '/bateria-moura/' ||
     pathname === '/lp/bateria-moura' ||
     pathname === '/lp/bateria-moura/';
-  const isLp = pathname === '/lp' || isNauticaLp || isMouraLp || (pathname ? pathname.startsWith('/lp') : false) || isBing;
+  const isEstacionariaLp =
+    pathname === '/bateria-estacionaria-nobreak' ||
+    pathname === '/bateria-estacionaria-nobreak/' ||
+    pathname === '/lp/bateria-estacionaria-nobreak' ||
+    pathname === '/lp/bateria-estacionaria-nobreak/';
+  const isLp =
+    pathname === '/lp' ||
+    isNauticaLp ||
+    isMouraLp ||
+    isEstacionariaLp ||
+    (pathname ? pathname.startsWith('/lp') : false) ||
+    isBing;
 
   useEffect(() => {
     // Se o usuário prefere movimento reduzido, exibe direto
@@ -70,7 +81,9 @@ export function MobileContact() {
     ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria náutica`
     : isMouraLp
       ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de Bateria Moura em Salvador`
-      : `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria`;
+      : isEstacionariaLp
+        ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de Bateria para Nobreak / Estacionária em Salvador`
+        : `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria`;
   const lpWhatsAppUrl = `https://api.whatsapp.com/send?phone=${site.phone}&text=${encodeURIComponent(lpMessage)}`;
 
   return (

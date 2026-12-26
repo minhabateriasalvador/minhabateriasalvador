@@ -1632,6 +1632,65 @@ html, body, .landing-page {
   }
 }
 
+/* LP Nobreak & Estacionária: Grid 2 Blocos + Atalho Foto WhatsApp */
+.catalog-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.catalog-media-wide {
+  aspect-ratio: 16 / 9;
+}
+.lp-photo-shortcut {
+  margin-top: 34px;
+  background: linear-gradient(135deg, rgba(7, 93, 175, 0.28) 0%, rgba(4, 29, 67, 0.88) 100%);
+  border: 1.5px solid rgba(255, 218, 0, 0.5);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+.lp-photo-shortcut-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--yellow);
+  margin-bottom: 10px;
+}
+.lp-photo-shortcut-copy h3 {
+  color: #fff;
+  font-size: 1.38rem;
+  margin-bottom: 10px;
+}
+.lp-photo-shortcut-copy p {
+  color: #cbe0f6;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  max-width: 680px;
+}
+.lp-photo-shortcut-action {
+  flex-shrink: 0;
+}
+@media (max-width: 860px) {
+  .catalog-grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .lp-photo-shortcut {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 20px;
+    gap: 20px;
+  }
+  .lp-photo-shortcut-action,
+  .lp-photo-shortcut-action .button {
+    width: 100%;
+  }
+}
+
 
 
 
