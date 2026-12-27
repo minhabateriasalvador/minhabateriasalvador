@@ -98,6 +98,7 @@ a.neighborhood-chip:hover{border-color:var(--blue);background:#edf4fc}
 .inner-hero-split{display:grid;grid-template-columns:1.2fr 0.8fr;gap:40px;align-items:center}
 .inner-hero-image{display:flex;justify-content:center;align-items:center}
 .inner-hero-image img{border-radius:14px;background:#ffffff10;padding:12px;border:1px solid #ffffff25;box-shadow:0 15px 30px #00000030;max-height:300px;width:auto;object-fit:contain}
+.inner-hero-image.no-frame img{background:transparent;border:none;padding:0;box-shadow:none;border-radius:0;max-height:340px}
 .article-featured-image{margin:28px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 20px #041d430a}
 .article-featured-image img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
 .article-featured-image figcaption{background:#f8fafd;padding:10px 16px;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}

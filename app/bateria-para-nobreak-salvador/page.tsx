@@ -229,12 +229,12 @@ export default function BateriaParaNobreakSalvadorPage() {
             </div>
           </div>
 
-          <div className="inner-hero-image">
+          <div className="inner-hero-image no-frame">
             <Image
-              src="/images/hero-bateria-nobreak-salvador.webp"
-              alt="Bateria Moura Nobreak VRLA 12V 7Ah, 9Ah e 12Ah em Salvador"
-              width={360}
-              height={278}
+              src="/images/hero-nobreak-tecnologia.webp"
+              alt="Bateria Moura Nobreak VRLA e tecnologia UPS em Salvador"
+              width={420}
+              height={338}
               priority
             />
           </div>
