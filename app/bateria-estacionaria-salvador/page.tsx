@@ -62,14 +62,24 @@ const estacionariaCards = [
     subject: 'Bateria Estacionária Moura Clean 100Ah ou 105Ah',
   },
   {
-    id: 'MOURA-CLEAN-150-220',
-    amperage: '150Ah / 220Ah',
+    id: 'MOURA-CLEAN-150',
+    amperage: '150Ah',
     warrantyMonths: 24,
-    title: 'Bateria Estacionária Moura Clean 150Ah e 220Ah',
+    title: 'Bateria Estacionária Moura Clean 150Ah (12MC150)',
     applicationSummary:
-      'Alta autonomia para grandes bancos estacionários 24V/48V do mesmo lote, hospitais, telecom e sistemas solares.',
+      'Alta autonomia para sistemas solares de médio porte, hospitais, data centers, telecomunicações e geradores.',
     image: '/images/moura-clean-estacionaria.webp',
-    subject: 'Bateria Estacionária Moura Clean 150Ah ou 220Ah',
+    subject: 'Bateria Estacionária Moura Clean 150Ah (12MC150)',
+  },
+  {
+    id: 'MOURA-CLEAN-220',
+    amperage: '220Ah',
+    warrantyMonths: 24,
+    title: 'Bateria Estacionária Moura Clean 220Ah (12MC220)',
+    applicationSummary:
+      'Máxima reserva de energia para grandes bancos estacionários 24V/48V do mesmo lote, subestações e telecom.',
+    image: '/images/moura-clean-estacionaria.webp',
+    subject: 'Bateria Estacionária Moura Clean 220Ah (12MC220)',
   },
 ];
 
@@ -240,12 +250,12 @@ export default function BateriaEstacionariaSalvadorPage() {
             </div>
           </div>
 
-          <div className="inner-hero-image">
+          <div className="inner-hero-image no-frame">
             <Image
               src="/images/moura-clean-estacionaria.webp"
               alt="Bateria Estacionária Moura Clean 45Ah a 220Ah em Salvador"
-              width={340}
-              height={283}
+              width={380}
+              height={316}
               priority
             />
           </div>
