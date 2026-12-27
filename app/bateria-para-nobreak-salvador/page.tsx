@@ -1,15 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import {
-  Camera,
-  CheckCircle2,
-  Cpu,
-  CreditCard,
-  FileText,
-  ShieldCheck,
-  Truck,
-  Zap,
-} from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Cpu, ShieldCheck, Truck } from 'lucide-react';
 import {
   Breadcrumbs,
   ContactButton,
@@ -18,7 +9,7 @@ import {
   SpecTable,
   UrgentCta,
 } from '../components';
-import { site, social } from '../site';
+import { site, social, whatsapp } from '../site';
 
 const slug = 'bateria-para-nobreak-salvador';
 const title = 'Bateria para Nobreak em Salvador | 12V 7Ah, 9Ah e 12Ah VRLA';
@@ -48,6 +39,39 @@ export const metadata: Metadata = {
     images: ['/images/cat-nobreak-vrla-cftv.webp'],
   },
 };
+
+const nobreakCards = [
+  {
+    id: 'MOURA-12MVA-7',
+    amperage: '12V 7Ah',
+    warrantyMonths: 12,
+    title: 'Bateria Moura Nobreak 12V 7Ah (12MVA-7)',
+    applicationSummary:
+      'A mais utilizada em nobreaks APC, SMS, NHS, Intelbras, Ragtech, TS Shara, centrais de alarme, CFTV e portões eletrônicos.',
+    image: '/images/hero-bateria-nobreak-salvador.webp',
+    subject: 'Bateria Moura Nobreak 12V 7Ah (12MVA-7)',
+  },
+  {
+    id: 'MOURA-12MVA-9',
+    amperage: '12V 9Ah',
+    warrantyMonths: 12,
+    title: 'Bateria Moura Nobreak 12V 9Ah (12MVA-9)',
+    applicationSummary:
+      'Mesmas dimensões externas da 7Ah com maior autonomia para nobreaks de 600VA a 1500VA, computadores, caixas PDV e servidores.',
+    image: '/images/hero-bateria-nobreak-salvador.webp',
+    subject: 'Bateria Moura Nobreak 12V 9Ah (12MVA-9)',
+  },
+  {
+    id: 'MOURA-12MVA-12-18',
+    amperage: '12V 12Ah / 18Ah',
+    warrantyMonths: 12,
+    title: 'Bateria Moura Nobreak 12V 12Ah e 18Ah',
+    applicationSummary:
+      'Maior reserva de energia para nobreaks corporativos, senoidais, equipamentos médicos/odontológicos e racks de TI.',
+    image: '/images/hero-bateria-nobreak-salvador.webp',
+    subject: 'Bateria Moura Nobreak 12V 12Ah ou 18Ah',
+  },
+];
 
 const nobreakSpecs = [
   {
@@ -118,7 +142,7 @@ const nobreakFaqs = [
 export default function BateriaParaNobreakSalvadorPage() {
   const breadcrumbItems = [
     { name: 'Início', url: '/' },
-    { name: 'Baterias', url: '/produtos/' },
+    { name: 'Produtos', url: '/produtos/' },
     { name: 'Bateria para Nobreak Salvador', url: `/${slug}/` },
   ];
 
@@ -178,18 +202,18 @@ export default function BateriaParaNobreakSalvadorPage() {
         <div className="container inner-hero-split">
           <div>
             <p className="eyebrow">
-              <Cpu size={14} /> BATERIA VRLA / AGM • PRONTA-ENTREGA EM SALVADOR
+              <Cpu size={14} /> LINHA VRLA / AGM NOBREAK • SALVADOR
             </p>
-            <h1>Bateria para Nobreak em Salvador: 12V 7Ah, 9Ah e 12Ah.</h1>
+            <h1>Bateria para Nobreak em Salvador</h1>
             <p>
-              Linha completa de <strong>Bateria Moura Nobreak</strong> selada VRLA/AGM livre de
-              manutenção para nobreaks <strong>APC, SMS, NHS, Intelbras, Ragtech e TS Shara</strong>,
-              além de centrais de alarme, CFTV e portões eletrônicos. Estoque local no STIEP com
-              entrega rápida e <strong>NF-e</strong>.
+              Energia segura para nobreaks <strong>APC, SMS, NHS, Intelbras, Ragtech e TS Shara</strong>,
+              centrais de alarme, CFTV e portões eletrônicos. Modelos{' '}
+              <strong>12V 7Ah</strong>, <strong>12V 9Ah</strong> e <strong>12V 12Ah / 18Ah</strong>{' '}
+              com <strong>garantia oficial</strong>, pronta-entrega em Salvador e <strong>NF-e</strong>.
             </p>
             <div className="hero-actions" style={{ marginTop: '28px' }}>
               <ContactButton location="nobreak-hero" subject="Bateria para Nobreak em Salvador">
-                Orçar Bateria para Nobreak
+                Orçar Nobreak no WhatsApp
               </ContactButton>
               <a
                 className="phone-link"
@@ -199,8 +223,7 @@ export default function BateriaParaNobreakSalvadorPage() {
               >
                 <ShieldCheck size={20} />
                 <span>
-                  <small>Pronta-entrega + NF-e</small>
-                  {site.phoneDisplay}
+                  <small>Pronta-entrega + NF-e</small>12 meses de garantia
                 </span>
               </a>
             </div>
@@ -209,7 +232,7 @@ export default function BateriaParaNobreakSalvadorPage() {
           <div className="inner-hero-image">
             <Image
               src="/images/hero-bateria-nobreak-salvador.webp"
-              alt="Bateria Moura Nobreak VRLA com pronta-entrega em Salvador"
+              alt="Bateria Moura Nobreak VRLA 12V 7Ah, 9Ah e 12Ah em Salvador"
               width={360}
               height={278}
               priority
@@ -218,118 +241,164 @@ export default function BateriaParaNobreakSalvadorPage() {
         </div>
       </section>
 
-      <div className="container inner-content">
-        {/* Bloco de Resposta Direta (GEO) */}
+      <div className="container inner-content" style={{ maxWidth: '1160px' }}>
         <div className="direct-answer-box">
           <span className="direct-answer-title">
             Onde Comprar Bateria para Nobreak em Salvador com Pronta-Entrega?
           </span>
           <p>
-            A <strong>Minha Bateria Salvador</strong> oferece baterias seladas{' '}
-            <strong>VRLA / AGM Moura Nobreak (12V 5Ah, 7Ah, 9Ah, 12Ah e 18Ah)</strong> à
-            pronta-entrega em Salvador, com retirada imediata na loja do STIEP ou entrega rápida no
-            mesmo dia. Emitimos <strong>Nota Fiscal (NF-e)</strong> para pessoas físicas, empresas,
-            clínicas e condomínios.
+            A <strong>Minha Bateria Salvador</strong> comercializa a linha oficial{' '}
+            <strong>Moura Nobreak VRLA/AGM (12V 5Ah, 7Ah, 9Ah, 12Ah e 18Ah)</strong> com pronta
+            entrega saindo de nossa loja no STIEP para residências, escritórios, clínicas,
+            condomínios e empresas em Salvador, com emissão de <strong>Nota Fiscal (NF-e)</strong> e
+            garantia de fábrica.
           </p>
         </div>
 
-        {/* Atalho Técnico por Foto */}
-        <div className="inner-photo-callout">
-          <div className="inner-photo-callout-copy">
-            <span className="inner-photo-callout-badge">
-              <Camera size={15} aria-hidden="true" /> IDENTIFICAÇÃO POR FOTO • ZERO ERRO
-            </span>
-            <h3>Não sabe o código ou amperagem exata do seu nobreak?</h3>
-            <p>
-              Tire uma foto da etiqueta da bateria antiga ou do modelo do nobreak e envie no nosso
-              WhatsApp. Confirmamos voltagem (12V), amperagem (Ah), dimensões e tipo de terminal na
-              hora.
-            </p>
-          </div>
-          <div className="inner-photo-callout-action">
-            <ContactButton
-              location="nobreak-photo-shortcut"
-              subject="identificação por foto de Bateria para Nobreak"
-            >
-              Enviar foto no WhatsApp
-            </ContactButton>
-          </div>
-        </div>
-
         <section>
-          <h2>Por que Comprar sua Bateria de Nobreak na Minha Bateria?</h2>
-          <div
-            className="benefits-grid"
-            style={{ margin: '25px 0', border: 'none', background: 'transparent' }}
-          >
-            <div className="benefit">
-              <Truck size={26} color="var(--blue)" />
-              <div>
-                <strong>Pronta-Entrega em Salvador</strong>
-                <span>Envio ágil no mesmo dia ou retirada no STIEP</span>
-              </div>
-            </div>
-            <div className="benefit">
-              <FileText size={26} color="var(--blue)" />
-              <div>
-                <strong>Nota Fiscal (NF-e) para CNPJ</strong>
-                <span>Atendimento ágil para empresas, TI e condomínios</span>
-              </div>
-            </div>
-            <div className="benefit">
-              <CheckCircle2 size={26} color="var(--blue)" />
-              <div>
-                <strong>100% Novas e Lacradas</strong>
-                <span>Lote recente com garantia oficial de fábrica</span>
-              </div>
-            </div>
-            <div className="benefit">
-              <CreditCard size={26} color="var(--blue)" />
-              <div>
-                <strong>Até 10x Sem Juros ou Pix</strong>
-                <span>Condições facilitadas para reposição unitária ou em lote</span>
-              </div>
-            </div>
+          <h2>Principais Amperagens para Nobreak em Salvador</h2>
+          <p>
+            Confira os 3 modelos mais procurados para nobreaks, CFTV e alarmes, com disponibilidade
+            imediata em Salvador:
+          </p>
+
+          <div className="catalog-products-grid">
+            {nobreakCards.map((product) => (
+              <article key={product.id} className="catalog-product-card">
+                <div className="catalog-product-top">
+                  <span className="catalog-product-eyebrow">
+                    MOURA NOBREAK • {product.amperage}
+                  </span>
+                  <span className="catalog-product-warranty">
+                    {product.warrantyMonths} meses de garantia
+                  </span>
+                </div>
+
+                <div className="catalog-product-body">
+                  <a
+                    href={whatsapp(product.subject)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-contact="whatsapp"
+                    data-location="nobreak-card-img"
+                    className="catalog-product-media"
+                  >
+                    <Image
+                      src={product.image}
+                      alt={`${product.title} — Minha Bateria Salvador`}
+                      width={260}
+                      height={200}
+                    />
+                  </a>
+
+                  <div className="catalog-product-info">
+                    <h3 className="catalog-product-title">
+                      <a
+                        href={whatsapp(product.subject)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-contact="whatsapp"
+                        data-location="nobreak-card-title"
+                      >
+                        {product.title}
+                      </a>
+                    </h3>
+                    <p className="catalog-product-apps">{product.applicationSummary}</p>
+                    <div className="catalog-product-price-box">
+                      <strong className="catalog-product-price" style={{ fontSize: '1.05rem' }}>
+                        Pronta-entrega em Salvador
+                      </strong>
+                      <small>Envie a foto da etiqueta no WhatsApp • NF-e disponível</small>
+                    </div>
+                    <a
+                      href={whatsapp(product.subject)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-contact="whatsapp"
+                      data-location="nobreak-card-cta"
+                      className="catalog-product-detail-link"
+                    >
+                      <span>Consultar preço no WhatsApp</span>
+                      <ArrowUpRight size={17} aria-hidden="true" />
+                    </a>
+                  </div>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
 
         <section>
-          <h2>Tabela de Modelos de Bateria para Nobreak (VRLA / AGM)</h2>
+          <h2>Comparativo Técnico — Bateria para Nobreak VRLA</h2>
           <p>
-            Confira as principais capacidades disponíveis em Salvador. Para bancos externos acima de
-            45Ah, acesse também nossa página de{' '}
+            Precisa de bancos externos acima de 45Ah? Confira também nossa página de{' '}
             <a href="/bateria-estacionaria-salvador/" className="inline-link">
               Bateria Estacionária em Salvador (Moura Clean 45Ah a 220Ah)
             </a>
-            :
+            .
           </p>
           <SpecTable models={nobreakSpecs} brandName="Bateria para Nobreak VRLA" />
         </section>
 
+        <section>
+          <h2>Diferenciais da Bateria para Nobreak na Minha Bateria Salvador</h2>
+          <ul className="product-highlights-list">
+            <li>
+              <CheckCircle2 size={18} />
+              <span>
+                <strong>Identificação por Foto sem Erro:</strong> tire uma foto da etiqueta da
+                bateria antiga ou do nobreak e confirmamos voltagem (12V), amperagem e terminal
+                (F1/F2) na hora pelo WhatsApp.
+              </span>
+            </li>
+            <li>
+              <CheckCircle2 size={18} />
+              <span>
+                <strong>Tecnologia VRLA / AGM Selada:</strong> não vaza, dispensa reposição de água
+                e opera com total segurança em ambientes internos, escritórios e racks de TI.
+              </span>
+            </li>
+            <li>
+              <CheckCircle2 size={18} />
+              <span>
+                <strong>Nota Fiscal (NF-e) para PF e CNPJ:</strong> atendimento ágil para empresas,
+                clínicas, técnicos de TI, integradores de CFTV e condomínios em Salvador.
+              </span>
+            </li>
+            <li>
+              <Truck size={18} />
+              <span>
+                <strong>Entrega Ágil ou Retirada no STIEP:</strong> estoque local para reposição no
+                mesmo dia em Salvador, com pagamento via Pix ou cartão em até 10x sem juros.
+              </span>
+            </li>
+          </ul>
+        </section>
+
         <UrgentCta
-          subject="Bateria para Nobreak com entrega em Salvador"
           title="Seu nobreak está apitando ou desligando na queda de energia?"
-          text="Envie a foto da bateria antiga ou o modelo do nobreak no WhatsApp. Passamos o orçamento na hora com entrega rápida em Salvador ou retirada no STIEP."
+          text="Envie a foto da bateria antiga ou o modelo do nobreak no WhatsApp. Confirmamos a especificação exata e enviamos com rapidez em Salvador."
+          subject="Bateria para Nobreak VRLA (12V 5Ah, 7Ah, 9Ah, 12Ah ou 18Ah)"
         />
 
-        <NeighborhoodGrid />
-
-        <section className="faq-section" style={{ marginTop: '48px' }}>
-          <h2>Dúvidas Frequentes sobre Bateria para Nobreak em Salvador</h2>
+        <section>
+          <h2>Dúvidas Frequentes sobre Bateria para Nobreak</h2>
           <FAQ items={nobreakFaqs} />
         </section>
+
+        <NeighborhoodGrid />
       </div>
 
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c'),
+          __html: JSON.stringify(productSchema).replace(/</g, '\\u003c'),
         }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(productSchema).replace(/</g, '\\u003c'),
+          __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c'),
         }}
       />
     </main>

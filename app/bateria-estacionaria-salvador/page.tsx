@@ -1,16 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import {
-  Building2,
-  Camera,
-  CheckCircle2,
-  CreditCard,
-  FileText,
-  Recycle,
-  ShieldCheck,
-  Truck,
-  Zap,
-} from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, ShieldCheck, Truck, Zap } from 'lucide-react';
 import {
   Breadcrumbs,
   ContactButton,
@@ -19,7 +9,7 @@ import {
   SpecTable,
   UrgentCta,
 } from '../components';
-import { site, social } from '../site';
+import { site, social, whatsapp } from '../site';
 
 const slug = 'bateria-estacionaria-salvador';
 const title = 'Bateria Estacionária em Salvador | Moura Clean 45Ah a 220Ah';
@@ -49,6 +39,39 @@ export const metadata: Metadata = {
     images: ['/images/cat-estacionaria-solar.webp'],
   },
 };
+
+const estacionariaCards = [
+  {
+    id: 'MOURA-CLEAN-45-60',
+    amperage: '45Ah / 60Ah',
+    warrantyMonths: 24,
+    title: 'Bateria Estacionária Moura Clean 45Ah e 60Ah',
+    applicationSummary:
+      'Ideal para módulos externos de nobreak, escritórios, racks de TI, clínicas e automação comercial.',
+    image: '/images/moura-clean-estacionaria.webp',
+    subject: 'Bateria Estacionária Moura Clean 45Ah ou 60Ah',
+  },
+  {
+    id: 'MOURA-CLEAN-100-105',
+    amperage: '100Ah / 105Ah',
+    warrantyMonths: 24,
+    title: 'Bateria Estacionária Moura Clean 100Ah e 105Ah',
+    applicationSummary:
+      'A mais procurada em Salvador para energia solar off-grid, provedores de internet, condomínios e som profissional.',
+    image: '/images/moura-clean-estacionaria.webp',
+    subject: 'Bateria Estacionária Moura Clean 100Ah ou 105Ah',
+  },
+  {
+    id: 'MOURA-CLEAN-150-220',
+    amperage: '150Ah / 220Ah',
+    warrantyMonths: 24,
+    title: 'Bateria Estacionária Moura Clean 150Ah e 220Ah',
+    applicationSummary:
+      'Alta autonomia para grandes bancos estacionários 24V/48V do mesmo lote, hospitais, telecom e sistemas solares.',
+    image: '/images/moura-clean-estacionaria.webp',
+    subject: 'Bateria Estacionária Moura Clean 150Ah ou 220Ah',
+  },
+];
 
 const estacionariaSpecs = [
   {
@@ -126,7 +149,7 @@ const estacionariaFaqs = [
 export default function BateriaEstacionariaSalvadorPage() {
   const breadcrumbItems = [
     { name: 'Início', url: '/' },
-    { name: 'Baterias', url: '/produtos/' },
+    { name: 'Produtos', url: '/produtos/' },
     { name: 'Bateria Estacionária Salvador', url: `/${slug}/` },
   ];
 
@@ -186,21 +209,22 @@ export default function BateriaEstacionariaSalvadorPage() {
         <div className="container inner-hero-split">
           <div>
             <p className="eyebrow">
-              <Zap size={14} /> CICLO PROFUNDO MOURA CLEAN • SALVADOR
+              <Zap size={14} /> LINHA ESTACIONÁRIA MOURA CLEAN • SALVADOR
             </p>
-            <h1>Bateria Estacionária em Salvador: Moura Clean 45Ah a 220Ah.</h1>
+            <h1>Bateria Estacionária Moura Clean em Salvador</h1>
             <p>
               Energia contínua de ciclo profundo para{' '}
               <strong>energia solar off-grid, telecomunicações, bancos de nobreaks corporativos</strong>,
-              hospitais, clínicas, condomínios e som profissional. Estoque em Salvador com{' '}
-              <strong>Nota Fiscal (NF-e)</strong>, separação por lote e desconto à base de troca.
+              hospitais, clínicas, condomínios e som profissional. Modelos{' '}
+              <strong>45Ah, 60Ah, 100Ah, 105Ah, 150Ah e 220Ah</strong> com{' '}
+              <strong>24 meses de garantia oficial</strong> e <strong>NF-e</strong>.
             </p>
             <div className="hero-actions" style={{ marginTop: '28px' }}>
               <ContactButton
                 location="estacionaria-hero"
                 subject="Bateria Estacionária Moura Clean em Salvador"
               >
-                Orçar Bateria Estacionária
+                Orçar Moura Clean no WhatsApp
               </ContactButton>
               <a
                 className="phone-link"
@@ -210,8 +234,7 @@ export default function BateriaEstacionariaSalvadorPage() {
               >
                 <ShieldCheck size={20} />
                 <span>
-                  <small>Atendimento PF e CNPJ</small>
-                  {site.phoneDisplay}
+                  <small>Garantia oficial + NF-e</small>24 meses Moura Clean
                 </span>
               </a>
             </div>
@@ -220,7 +243,7 @@ export default function BateriaEstacionariaSalvadorPage() {
           <div className="inner-hero-image">
             <Image
               src="/images/moura-clean-estacionaria.webp"
-              alt="Bateria Estacionária Moura Clean de ciclo profundo em Salvador"
+              alt="Bateria Estacionária Moura Clean 45Ah a 220Ah em Salvador"
               width={340}
               height={283}
               priority
@@ -229,123 +252,164 @@ export default function BateriaEstacionariaSalvadorPage() {
         </div>
       </section>
 
-      <div className="container inner-content">
-        {/* Bloco de Resposta Direta (GEO) */}
+      <div className="container inner-content" style={{ maxWidth: '1160px' }}>
         <div className="direct-answer-box">
           <span className="direct-answer-title">
             Onde Comprar Bateria Estacionária em Salvador com Nota Fiscal (NF-e)?
           </span>
           <p>
-            A <strong>Minha Bateria Salvador</strong> fornece a linha completa de{' '}
-            <strong>Bateria Estacionária Moura Clean (45Ah, 60Ah, 100Ah, 105Ah, 150Ah e 220Ah)</strong>{' '}
-            com pronta-entrega em Salvador e retirada na loja física no STIEP. Atendemos projetos
-            residenciais, empresas, clínicas, provedores e condomínios com unidades do mesmo lote e
-            emissão de <strong>NF-e</strong>.
+            A <strong>Minha Bateria Salvador</strong> comercializa a linha oficial{' '}
+            <strong>Moura Clean (45Ah, 60Ah, 100Ah, 105Ah, 150Ah e 220Ah)</strong> com pronta
+            entrega saindo de nossa loja no STIEP para empresas, clínicas, provedores, condomínios e
+            projetos solares em Salvador. Valores à base de troca com <strong>NF-e</strong> e 24
+            meses de garantia de fábrica.
           </p>
         </div>
 
         <section>
-          <h2>Diferenciais para Empresas, Condomínios e Projetos Solares</h2>
+          <h2>Principais Amperagens Estacionárias em Salvador</h2>
           <p>
-            Se você precisa de baterias compactas seladas (12V 5Ah, 7Ah, 9Ah ou 12Ah) para nobreaks
-            de mesa, alarmes ou CFTV, confira nossa página dedicada de{' '}
-            <a href="/bateria-para-nobreak-salvador/" className="inline-link">
-              Bateria para Nobreak em Salvador (VRLA / AGM)
-            </a>
-            . Para projetos de média e alta capacidade, conte com nossa estrutura B2B e B2C:
+            Confira as faixas de capacidade mais procuradas da linha Moura Clean, com separação do
+            mesmo lote e desconto à base de troca:
           </p>
 
-          <div
-            className="benefits-grid"
-            style={{ margin: '25px 0', border: 'none', background: 'transparent' }}
-          >
-            <div className="benefit">
-              <Building2 size={26} color="var(--blue)" />
-              <div>
-                <strong>Nota Fiscal (NF-e) para CNPJ</strong>
-                <span>Faturamento rápido para empresas, clínicas e condomínios</span>
-              </div>
-            </div>
-            <div className="benefit">
-              <CheckCircle2 size={26} color="var(--blue)" />
-              <div>
-                <strong>Mesmo Lote de Fabricação</strong>
-                <span>Ideal para bancos em série e paralelo (24V / 48V)</span>
-              </div>
-            </div>
-            <div className="benefit">
-              <Truck size={26} color="var(--blue)" />
-              <div>
-                <strong>Pronta-Entrega em Salvador</strong>
-                <span>Entrega ágil no mesmo dia ou retirada no STIEP</span>
-              </div>
-            </div>
-            <div className="benefit">
-              <Recycle size={26} color="var(--blue)" />
-              <div>
-                <strong>Desconto à Base de Troca</strong>
-                <span>Coleta e descarte ecológico CONAMA das baterias usadas</span>
-              </div>
-            </div>
+          <div className="catalog-products-grid">
+            {estacionariaCards.map((product) => (
+              <article key={product.id} className="catalog-product-card">
+                <div className="catalog-product-top">
+                  <span className="catalog-product-eyebrow">
+                    MOURA CLEAN • {product.amperage}
+                  </span>
+                  <span className="catalog-product-warranty">
+                    {product.warrantyMonths} meses de garantia
+                  </span>
+                </div>
+
+                <div className="catalog-product-body">
+                  <a
+                    href={whatsapp(product.subject)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-contact="whatsapp"
+                    data-location="estacionaria-card-img"
+                    className="catalog-product-media"
+                  >
+                    <Image
+                      src={product.image}
+                      alt={`${product.title} — Minha Bateria Salvador`}
+                      width={260}
+                      height={216}
+                    />
+                  </a>
+
+                  <div className="catalog-product-info">
+                    <h3 className="catalog-product-title">
+                      <a
+                        href={whatsapp(product.subject)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-contact="whatsapp"
+                        data-location="estacionaria-card-title"
+                      >
+                        {product.title}
+                      </a>
+                    </h3>
+                    <p className="catalog-product-apps">{product.applicationSummary}</p>
+                    <div className="catalog-product-price-box">
+                      <strong className="catalog-product-price" style={{ fontSize: '1.05rem' }}>
+                        Sob consulta • Base de troca
+                      </strong>
+                      <small>Mesmo lote para bancos 24V/48V • NF-e para CNPJ</small>
+                    </div>
+                    <a
+                      href={whatsapp(product.subject)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-contact="whatsapp"
+                      data-location="estacionaria-card-cta"
+                      className="catalog-product-detail-link"
+                    >
+                      <span>Consultar preço no WhatsApp</span>
+                      <ArrowUpRight size={17} aria-hidden="true" />
+                    </a>
+                  </div>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
 
-        {/* Atalho Técnico por Foto */}
-        <div className="inner-photo-callout">
-          <div className="inner-photo-callout-copy">
-            <span className="inner-photo-callout-badge">
-              <Camera size={15} aria-hidden="true" /> CONSULTORIA TÉCNICA • BANCOS E PROJETOS
-            </span>
-            <h3>Precisa repor um banco estacionário ou dimensionar sua amperagem?</h3>
-            <p>
-              Envie a foto da etiqueta da bateria atual ou a quantidade necessária pelo WhatsApp.
-              Passamos o orçamento na hora com desconto na troca, parcelamento em até 10x sem juros
-              ou condições para CNPJ.
-            </p>
-          </div>
-          <div className="inner-photo-callout-action">
-            <ContactButton
-              location="estacionaria-photo-shortcut"
-              subject="orçamento de Banco de Baterias Estacionárias Moura Clean"
-            >
-              Orçar no WhatsApp Agora
-            </ContactButton>
-          </div>
-        </div>
-
         <section>
-          <h2>Tabela de Amperagens — Bateria Estacionária Moura Clean</h2>
+          <h2>Comparativo Técnico — Moura Clean Estacionária</h2>
           <p>
-            Confira as especificações das baterias estacionárias de ciclo profundo disponíveis em
-            Salvador:
+            Procurando baterias compactas seladas (12V 5Ah, 7Ah, 9Ah ou 12Ah) para nobreaks de mesa,
+            alarmes ou CFTV? Veja nossa página de{' '}
+            <a href="/bateria-para-nobreak-salvador/" className="inline-link">
+              Bateria para Nobreak em Salvador (VRLA / AGM)
+            </a>
+            .
           </p>
           <SpecTable models={estacionariaSpecs} brandName="Bateria Estacionária Moura Clean" />
         </section>
 
+        <section>
+          <h2>Diferenciais da Bateria Estacionária Moura Clean</h2>
+          <ul className="product-highlights-list">
+            <li>
+              <CheckCircle2 size={18} />
+              <span>
+                <strong>Ciclo Profundo de Alta Durabilidade:</strong> placas reforçadas projetadas
+                para descargas constantes em energia solar, telecom, nobreaks corporativos e som.
+              </span>
+            </li>
+            <li>
+              <CheckCircle2 size={18} />
+              <span>
+                <strong>Unidades do Mesmo Lote (Bancos 24V / 48V):</strong> separamos baterias com a
+                mesma data de fabricação para garantir equilíbrio de carga e maior vida útil.
+              </span>
+            </li>
+            <li>
+              <CheckCircle2 size={18} />
+              <span>
+                <strong>Nota Fiscal (NF-e) e Desconto na Troca:</strong> atendimento ágil para
+                empresas, clínicas e condomínios com coleta e descarte ecológico CONAMA das sucatas.
+              </span>
+            </li>
+            <li>
+              <Truck size={18} />
+              <span>
+                <strong>Entrega Ágil em Salvador ou Retirada no STIEP:</strong> pronta-entrega para
+                reduzir o tempo de parada dos seus equipamentos, em até 10x sem juros ou Pix.
+              </span>
+            </li>
+          </ul>
+        </section>
+
         <UrgentCta
-          subject="Bateria Estacionária Moura Clean em Salvador"
-          title="Precisa de Bateria Estacionária 100Ah a 220Ah hoje em Salvador?"
-          text="Chame nossa equipe no WhatsApp. Confirmamos disponibilidade de lote, valor à base de troca e entrega rápida para sua empresa, condomínio ou projeto solar."
+          title="Precisa de Bateria Estacionária Moura Clean hoje em Salvador?"
+          text="Chame nossa equipe no WhatsApp informando a amperagem ou enviando a foto da etiqueta atual. Confirmamos lote disponível, desconto à base de troca e entrega rápida."
+          subject="Bateria Estacionária Moura Clean (45Ah, 60Ah, 100Ah, 105Ah, 150Ah ou 220Ah)"
         />
 
-        <NeighborhoodGrid />
-
-        <section className="faq-section" style={{ marginTop: '48px' }}>
-          <h2>Perguntas Frequentes sobre Bateria Estacionária em Salvador</h2>
+        <section>
+          <h2>Dúvidas Frequentes sobre Bateria Estacionária</h2>
           <FAQ items={estacionariaFaqs} />
         </section>
+
+        <NeighborhoodGrid />
       </div>
 
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c'),
+          __html: JSON.stringify(productSchema).replace(/</g, '\\u003c'),
         }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(productSchema).replace(/</g, '\\u003c'),
+          __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c'),
         }}
       />
     </main>
