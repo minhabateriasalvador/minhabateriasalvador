@@ -252,10 +252,10 @@ export default function BateriaEstacionariaSalvadorPage() {
 
           <div className="inner-hero-image no-frame">
             <Image
-              src="/images/moura-clean-estacionaria.webp"
-              alt="Bateria Estacionária Moura Clean 45Ah a 220Ah em Salvador"
-              width={380}
-              height={316}
+              src="/images/hero-estacionaria-solar.webp"
+              alt="Conjunto solar com baterias estacionárias Moura Clean em Salvador"
+              width={360}
+              height={360}
               priority
             />
           </div>
