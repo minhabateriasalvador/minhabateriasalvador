@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/bateria-zetta-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/bateria-start-stop-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/bateria-nautica-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
+    { path: '/bateria-para-nobreak-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
+    { path: '/bateria-estacionaria-salvador/', priority: 0.9, changeFrequency: 'weekly' as const },
     ...bairrosPages.map((b) => ({
       path: `/bairros/${b.slug}/`,
       priority: 0.85,

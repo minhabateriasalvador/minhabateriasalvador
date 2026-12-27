@@ -269,7 +269,10 @@ export default function ServicesPage() {
           </div>
           <h3>Procurando uma marca ou modelo específico?</h3>
           <p>
-            Além do serviço de socorro e Disk Bateria em domicílio, contamos com loja física no STIEP e estoque permanente das marcas líderes mundiais em baterias automotivas, náuticas e estacionárias. Conheça nossas linhas com entrega imediata em Salvador:
+            Além do serviço de socorro e Disk Bateria em domicílio, contamos com loja física no STIEP e estoque permanente das marcas líderes mundiais em baterias automotivas,{' '}
+            <a href="/bateria-nautica-salvador/" style={{ color: 'var(--yellow)', textDecoration: 'underline' }}>náuticas</a>,{' '}
+            <a href="/bateria-para-nobreak-salvador/" style={{ color: 'var(--yellow)', textDecoration: 'underline' }}>para nobreak (VRLA)</a> e{' '}
+            <a href="/bateria-estacionaria-salvador/" style={{ color: 'var(--yellow)', textDecoration: 'underline' }}>estacionárias (Moura Clean)</a>. Conheça nossas linhas com entrega imediata em Salvador:
           </p>
           <div className="authority-links-grid">
             <a href="/" className="authority-link-card">
