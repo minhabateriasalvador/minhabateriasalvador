@@ -49,6 +49,13 @@
 .urgent-content h3{font-size:1.6rem;color:#fff;margin-bottom:10px;letter-spacing:-.03em}
 .urgent-content p{color:#cbd9ec;font-size:.95rem;margin:0 0 18px}
 .urgent-benefits{display:flex;flex-wrap:wrap;gap:20px;font-size:.85rem;color:#fffae0}
+.inner-photo-callout{margin:36px 0 48px;background:linear-gradient(135deg,var(--navy) 0%,#093368 100%);border:1px solid #0e4a8f;border-radius:16px;padding:30px 34px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:28px;box-shadow:0 10px 26px #041d4320}
+.inner-photo-callout-copy{flex:1}
+.inner-photo-callout-badge{display:inline-flex;align-items:center;gap:7px;font-size:.75rem;font-weight:800;letter-spacing:.1em;color:var(--yellow);margin-bottom:10px}
+.inner-photo-callout-copy h3{font-size:1.45rem;color:#fff;margin:0 0 8px;letter-spacing:-.02em;line-height:1.25}
+.inner-photo-callout-copy p{color:#d7e4f5;font-size:.94rem;line-height:1.6;margin:0}
+.inner-photo-callout-action{flex-shrink:0}
+@media(max-width:768px){.inner-photo-callout{flex-direction:column;align-items:flex-start;padding:24px 20px;margin:28px 0 36px;gap:20px}}
 .urgent-benefits span{display:inline-flex;align-items:center;gap:7px}
 .urgent-action{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:240px}
 .urgent-action .button{width:100%;padding:16px 20px}

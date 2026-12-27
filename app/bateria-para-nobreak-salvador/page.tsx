@@ -209,11 +209,10 @@ export default function BateriaParaNobreakSalvadorPage() {
           <div className="inner-hero-image">
             <Image
               src="/images/hero-bateria-nobreak-salvador.webp"
-              alt="Bateria Moura Nobreak VRLA e tecnologia UPS com pronta-entrega em Salvador"
-              width={480}
-              height={386}
+              alt="Bateria Moura Nobreak VRLA com pronta-entrega em Salvador"
+              width={360}
+              height={278}
               priority
-              style={{ maxHeight: '340px', width: 'auto' }}
             />
           </div>
         </div>
@@ -234,65 +233,11 @@ export default function BateriaParaNobreakSalvadorPage() {
           </p>
         </div>
 
-        <section>
-          <h2>Aplicações das Baterias Seladas VRLA / AGM</h2>
-          <p>
-            As baterias seladas reguladas por válvula (VRLA/AGM) não vazam, dispensam reposição de
-            água e podem operar em ambientes internos com total segurança:
-          </p>
-
-          <div className="visual-showcase">
-            <div className="visual-card">
-              <Image
-                src="/images/moura-nobreak-vrla.webp"
-                alt="Bateria Moura Nobreak 12V 7Ah e 9Ah VRLA em Salvador"
-                width={160}
-                height={160}
-              />
-              <h4>Nobreaks (APC, SMS, NHS, Intelbras)</h4>
-              <p>
-                Modelos 12V 7Ah, 9Ah e 12Ah para computadores, servidores, caixas PDV, clínicas e
-                estações de trabalho.
-              </p>
-            </div>
-            <div className="visual-card">
-              <Image
-                src="/images/cat-nobreak-vrla-cftv.webp"
-                alt="Bateria para CFTV, alarme, cerca elétrica e portão eletrônico em Salvador"
-                width={160}
-                height={160}
-                style={{ objectFit: 'cover', borderRadius: '8px' }}
-              />
-              <h4>Alarme, CFTV e Portões</h4>
-              <p>
-                Energia reserva confiável para câmeras de segurança, DVRs, centrais de alarme,
-                cercas elétricas e iluminação de emergência.
-              </p>
-            </div>
-            <div className="visual-card">
-              <Image
-                src="/images/moura-clean-estacionaria.webp"
-                alt="Bateria Estacionária Moura Clean para módulos externos de nobreak"
-                width={160}
-                height={160}
-              />
-              <h4>Módulos Externos (45Ah a 220Ah)</h4>
-              <p>
-                Precisa de autonomia prolongada para bancos externos de nobreak, telecom ou energia
-                solar? Conheça nossa linha de ciclo profundo.
-              </p>
-              <a href="/bateria-estacionaria-salvador/" className="visual-card-link">
-                Ver Bateria Estacionária Moura Clean →
-              </a>
-            </div>
-          </div>
-        </section>
-
         {/* Atalho Técnico por Foto */}
-        <div className="lp-photo-shortcut">
-          <div className="lp-photo-shortcut-copy">
-            <span className="lp-photo-shortcut-badge">
-              <Camera size={16} aria-hidden="true" /> IDENTIFICAÇÃO POR FOTO • ZERO ERRO
+        <div className="inner-photo-callout">
+          <div className="inner-photo-callout-copy">
+            <span className="inner-photo-callout-badge">
+              <Camera size={15} aria-hidden="true" /> IDENTIFICAÇÃO POR FOTO • ZERO ERRO
             </span>
             <h3>Não sabe o código ou amperagem exata do seu nobreak?</h3>
             <p>
@@ -301,7 +246,7 @@ export default function BateriaParaNobreakSalvadorPage() {
               hora.
             </p>
           </div>
-          <div className="lp-photo-shortcut-action">
+          <div className="inner-photo-callout-action">
             <ContactButton
               location="nobreak-photo-shortcut"
               subject="identificação por foto de Bateria para Nobreak"

@@ -219,12 +219,11 @@ export default function BateriaEstacionariaSalvadorPage() {
 
           <div className="inner-hero-image">
             <Image
-              src="/images/hero-nobreak-estacionaria.webp"
-              alt="Bateria Estacionária Moura Clean para energia solar, telecom e bancos de nobreak em Salvador"
-              width={420}
-              height={380}
+              src="/images/moura-clean-estacionaria.webp"
+              alt="Bateria Estacionária Moura Clean de ciclo profundo em Salvador"
+              width={340}
+              height={283}
               priority
-              style={{ maxHeight: '340px', width: 'auto' }}
             />
           </div>
         </div>
@@ -244,57 +243,6 @@ export default function BateriaEstacionariaSalvadorPage() {
             emissão de <strong>NF-e</strong>.
           </p>
         </div>
-
-        <section>
-          <h2>Principais Linhas Estacionárias Disponíveis</h2>
-          <p>
-            A linha Moura Clean foi desenvolvida para oferecer segurança em ambientes fechados, baixa
-            emissão de gases e alta resistência a ciclos profundos de descarga:
-          </p>
-
-          <div className="visual-showcase">
-            <div className="visual-card">
-              <Image
-                src="/images/moura-clean-estacionaria.webp"
-                alt="Bateria Estacionária Moura Clean 45Ah e 60Ah"
-                width={160}
-                height={160}
-              />
-              <h4>Moura Clean 45Ah e 60Ah</h4>
-              <p>
-                Ideal para racks de TI, clínicas, escritórios e módulos externos de nobreaks de
-                médio porte.
-              </p>
-            </div>
-            <div className="visual-card">
-              <Image
-                src="/images/cat-estacionaria-solar.webp"
-                alt="Bateria Estacionária 100Ah para energia solar off-grid e telecom em Salvador"
-                width={160}
-                height={160}
-                style={{ objectFit: 'cover', borderRadius: '8px' }}
-              />
-              <h4>Moura Clean 100Ah e 105Ah</h4>
-              <p>
-                A capacidade mais procurada em Salvador para energia solar off-grid, provedores de
-                internet, condomínios e som profissional.
-              </p>
-            </div>
-            <div className="visual-card">
-              <Image
-                src="/images/moura-clean-estacionaria.webp"
-                alt="Bancos de Baterias Estacionárias 150Ah e 220Ah Moura Clean"
-                width={160}
-                height={160}
-              />
-              <h4>Bancos 150Ah e 220Ah (24V / 48V)</h4>
-              <p>
-                Unidades novas do mesmo lote de fabricação para hospitais, data centers, telecom e
-                grandes bancos estacionários.
-              </p>
-            </div>
-          </div>
-        </section>
 
         <section>
           <h2>Diferenciais para Empresas, Condomínios e Projetos Solares</h2>
@@ -343,10 +291,10 @@ export default function BateriaEstacionariaSalvadorPage() {
         </section>
 
         {/* Atalho Técnico por Foto */}
-        <div className="lp-photo-shortcut">
-          <div className="lp-photo-shortcut-copy">
-            <span className="lp-photo-shortcut-badge">
-              <Camera size={16} aria-hidden="true" /> CONSULTORIA TÉCNICA • BANCOS E PROJETOS
+        <div className="inner-photo-callout">
+          <div className="inner-photo-callout-copy">
+            <span className="inner-photo-callout-badge">
+              <Camera size={15} aria-hidden="true" /> CONSULTORIA TÉCNICA • BANCOS E PROJETOS
             </span>
             <h3>Precisa repor um banco estacionário ou dimensionar sua amperagem?</h3>
             <p>
@@ -355,7 +303,7 @@ export default function BateriaEstacionariaSalvadorPage() {
               ou condições para CNPJ.
             </p>
           </div>
-          <div className="lp-photo-shortcut-action">
+          <div className="inner-photo-callout-action">
             <ContactButton
               location="estacionaria-photo-shortcut"
               subject="orçamento de Banco de Baterias Estacionárias Moura Clean"
