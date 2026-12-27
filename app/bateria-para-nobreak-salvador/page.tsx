@@ -43,33 +43,43 @@ export const metadata: Metadata = {
 const nobreakCards = [
   {
     id: 'MOURA-12MVA-7',
-    amperage: '12V 7Ah',
+    eyebrow: 'MOURA NOBREAK VRLA • 12V 7Ah',
     warrantyMonths: 12,
-    title: 'Bateria Moura Nobreak 12V 7Ah (12MVA-7)',
+    title: 'Bateria Moura Nobreak VRLA 12V 7Ah',
     applicationSummary:
-      'A mais utilizada em nobreaks APC, SMS, NHS, Intelbras, Ragtech, TS Shara, centrais de alarme, CFTV e portões eletrônicos.',
-    image: '/images/hero-bateria-nobreak-salvador.webp',
-    subject: 'Bateria Moura Nobreak 12V 7Ah (12MVA-7)',
+      'Selada AGM regulada por válvula (livre de manutenção). Ideal para nobreaks APC, SMS, NHS, Intelbras, Ragtech, alarmes, CFTV e portões.',
+    image: '/images/moura-nobreak-vrla-card.webp',
+    subject: 'Bateria Moura Nobreak VRLA 12V 7Ah',
   },
   {
     id: 'MOURA-12MVA-9',
-    amperage: '12V 9Ah',
+    eyebrow: 'MOURA NOBREAK VRLA • 12V 9Ah',
     warrantyMonths: 12,
-    title: 'Bateria Moura Nobreak 12V 9Ah (12MVA-9)',
+    title: 'Bateria Moura Nobreak VRLA 12V 9Ah',
     applicationSummary:
-      'Mesmas dimensões externas da 7Ah com maior autonomia para nobreaks de 600VA a 1500VA, computadores, caixas PDV e servidores.',
-    image: '/images/hero-bateria-nobreak-salvador.webp',
-    subject: 'Bateria Moura Nobreak 12V 9Ah (12MVA-9)',
+      'Mesmas dimensões externas da 7Ah com maior autonomia em ambientes internos e equipamentos sensíveis (nobreaks 600VA a 1500VA e servidores).',
+    image: '/images/moura-nobreak-vrla-card.webp',
+    subject: 'Bateria Moura Nobreak VRLA 12V 9Ah',
   },
   {
     id: 'MOURA-12MVA-12-18',
-    amperage: '12V 12Ah / 18Ah',
+    eyebrow: 'MOURA NOBREAK VRLA • 12V 12Ah / 18Ah',
     warrantyMonths: 12,
-    title: 'Bateria Moura Nobreak 12V 12Ah e 18Ah',
+    title: 'Bateria Moura Nobreak VRLA 12V 12Ah e 18Ah',
     applicationSummary:
-      'Maior reserva de energia para nobreaks corporativos, senoidais, equipamentos médicos/odontológicos e racks de TI.',
+      'Construção AGM selada com maior reserva de energia para nobreaks corporativos, senoidais, equipamentos médicos e racks de TI.',
+    image: '/images/moura-nobreak-vrla-card.webp',
+    subject: 'Bateria Moura Nobreak VRLA 12V 12Ah ou 18Ah',
+  },
+  {
+    id: 'MOURA-12MN2000',
+    eyebrow: 'MOURA NOBREAK MN • 105Ah (C20)',
+    warrantyMonths: 24,
+    title: 'Bateria Moura Nobreak 12MN2000 (105Ah)',
+    applicationSummary:
+      'Linha MN ventilada chumbo-ácido de alta capacidade (105Ah em C20, ~25,4 kg). Ideal para bancos externos de nobreaks corporativos e alta autonomia.',
     image: '/images/hero-bateria-nobreak-salvador.webp',
-    subject: 'Bateria Moura Nobreak 12V 12Ah ou 18Ah',
+    subject: 'Bateria Moura Nobreak 12MN2000 (105Ah)',
   },
 ];
 
@@ -108,6 +118,13 @@ const nobreakSpecs = [
     cca: 'VRLA / AGM 12V',
     application: 'Nobreaks senoidais, bancos internos de alta potência, automação comercial e telecom',
     warranty: '12 meses',
+  },
+  {
+    code: 'Moura Nobreak 12MN2000 (Linha MN)',
+    capacity: '105 Ah (C20)',
+    cca: 'Chumbo-Ácido 12V',
+    application: 'Bancos externos de nobreaks corporativos, servidores, clínicas e sistemas de alta autonomia',
+    warranty: '24 meses',
   },
 ];
 
@@ -256,10 +273,11 @@ export default function BateriaParaNobreakSalvadorPage() {
         </div>
 
         <section>
-          <h2>Principais Amperagens para Nobreak em Salvador</h2>
+          <h2>Principais Modelos e Amperagens para Nobreak em Salvador</h2>
           <p>
-            Confira os 3 modelos mais procurados para nobreaks, CFTV e alarmes, com disponibilidade
-            imediata em Salvador:
+            Confira as opções da linha selada <strong>Moura Nobreak VRLA/AGM</strong> e a linha de
+            alta capacidade <strong>Moura Nobreak MN (12MN2000 — 105Ah)</strong> disponíveis em
+            Salvador:
           </p>
 
           <div className="catalog-products-grid">
@@ -267,7 +285,7 @@ export default function BateriaParaNobreakSalvadorPage() {
               <article key={product.id} className="catalog-product-card">
                 <div className="catalog-product-top">
                   <span className="catalog-product-eyebrow">
-                    MOURA NOBREAK • {product.amperage}
+                    {product.eyebrow}
                   </span>
                   <span className="catalog-product-warranty">
                     {product.warrantyMonths} meses de garantia
