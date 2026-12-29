@@ -196,7 +196,7 @@ export default function BateriaParaNobreakSalvadorPage() {
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'BRL',
-      lowPrice: 89,
+      lowPrice: 129.9,
       highPrice: 490,
       offerCount: 5,
       priceValidUntil: '2027-12-31',
