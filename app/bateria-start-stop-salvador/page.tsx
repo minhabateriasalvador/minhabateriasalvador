@@ -61,9 +61,9 @@ export default function StartStopPage() {
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'BRL',
-      lowPrice: 690,
-      highPrice: 1590,
-      offerCount: 6,
+      lowPrice: 839.9,
+      highPrice: 939.9,
+      offerCount: 2,
       priceValidUntil: '2027-12-31',
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',

@@ -61,9 +61,9 @@ export default function MouraPage() {
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'BRL',
-      lowPrice: 389,
-      highPrice: 980,
-      offerCount: 6,
+      lowPrice: 499.9,
+      highPrice: 939.9,
+      offerCount: 5,
       priceValidUntil: '2027-12-31',
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',

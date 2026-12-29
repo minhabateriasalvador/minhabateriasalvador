@@ -60,9 +60,9 @@ export default function ZettaPage() {
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'BRL',
-      lowPrice: 289,
-      highPrice: 490,
-      offerCount: 6,
+      lowPrice: 399.9,
+      highPrice: 409.9,
+      offerCount: 2,
       priceValidUntil: '2027-12-31',
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
