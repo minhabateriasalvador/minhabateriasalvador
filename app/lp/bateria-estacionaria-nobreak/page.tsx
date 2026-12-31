@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 const lpEstacionariaWhatsapp = (subject?: string) => {
   const text = subject
     ? `Encontrei vocês no *Google*, gostaria de um orçamento de ${subject}`
-    : `Encontrei vocês no *Google*, gostaria de um orçamento de Bateria para Nobreak / Estacionária em Salvador`;
+    : `Encontrei vocês no *Google*, gostaria de um orçamento de Bateria para Nobreak / Estacionária`;
   return `https://api.whatsapp.com/send?phone=${site.phone}&text=${encodeURIComponent(text)}`;
 };
 

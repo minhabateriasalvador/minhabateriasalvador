@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const lpMouraWhatsapp = (subject?: string) => {
   const text = subject
     ? `Encontrei vocês no *Google*, gostaria de um orçamento de ${subject}`
-    : `Encontrei vocês no *Google*, gostaria de um orçamento de Bateria Moura em Salvador`;
+    : `Encontrei vocês no *Google*, gostaria de um orçamento de Bateria Moura`;
   return `https://api.whatsapp.com/send?phone=${site.phone}&text=${encodeURIComponent(text)}`;
 };
 

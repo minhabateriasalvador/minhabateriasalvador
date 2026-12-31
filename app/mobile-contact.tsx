@@ -80,9 +80,9 @@ export function MobileContact() {
   const lpMessage = isNauticaLp
     ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria náutica`
     : isMouraLp
-      ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de Bateria Moura em Salvador`
+      ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de Bateria Moura`
       : isEstacionariaLp
-        ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de Bateria para Nobreak / Estacionária em Salvador`
+        ? `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de Bateria para Nobreak / Estacionária`
         : `Encontrei vocês no *${sourceName}*, gostaria de um orçamento de bateria`;
   const lpWhatsAppUrl = `https://api.whatsapp.com/send?phone=${site.phone}&text=${encodeURIComponent(lpMessage)}`;
 
